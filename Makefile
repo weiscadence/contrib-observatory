@@ -14,6 +14,12 @@ verify-snapshot:
 	cd field/raw-bodies-2026-11-25 && sha256sum -c --quiet SHA256SUMS
 	cd field/raw-census-2026-11-25 && sha256sum -c --quiet SHA256SUMS
 
+# public clone: raw third-party bodies are not shipped (see FETCH.md). Verify every file that IS shipped.
+verify-public:
+	cd raw && grep -v '#' SHA256SUMS | sha256sum -c --quiet
+	grep -v '  Makefile$$' PUBLIC-MANIFEST.txt | awk '{print $$1"  "$$3}' | sha256sum -c --quiet
+.PHONY: verify-public
+
 # field census (headline): offline from the sealed field/raw-census-2026-11-25/ (fetched by field/census.py)
 field/REPORT-CENSUS.md: field/census_build.py field/census_report.py field/collect.py field/raw-census-2026-11-25/SHA256SUMS
 	nice -n 19 $(PY) field/census_build.py

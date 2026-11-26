@@ -1,0 +1,9 @@
+name: check
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: every shipped file matches its sealed hash
+        run: make verify-public
