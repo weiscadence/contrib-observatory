@@ -9,9 +9,10 @@ written by other people and are not ours to relicense (see LICENSE-DATA.md). Wha
   `raw/SHA256SUMS`) and the seeded sample lists (`field/raw-census-2026-11-25/sample-*.txt`);
 * the fetch scripts.
 
-What runs offline from the public copy: `make bench` (rebuilds and rescores the benchmark from the shipped census
-tables; the output is byte-identical to the private build, checked by `make public`). What needs a refetch: `make`
-(the full census and case study), because it verifies and parses the raw pages.
+What runs offline from the public copy: `make`, which checks every shipped file against its seal and then runs
+`make bench` (rebuilds and rescores the benchmark from the shipped census tables; `git status` stays clean
+afterwards, and CI checks that on every push). What needs a refetch: the full census and case study, because they
+verify and parse the raw pages. Once `raw/pr-meta.json` is present, `make` switches to the full rebuild.
 
 To refetch (read-only, needs your own `gh` login; a full census is roughly 10k GraphQL points):
 

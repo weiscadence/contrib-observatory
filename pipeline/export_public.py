@@ -170,6 +170,19 @@ def main():
         if a != b and f != "manifest.json":
             print(f"BENCH REBUILD MISMATCH in public copy: {f}"); sys.exit(1)
     print("bench rebuild from public tables: instances.jsonl and labels.jsonl identical")
+    # manifest.json records the hashes of the (pseudonymised) input tables, so the public copy carries its own seal
+    seal = os.path.join(DIST, "bench", "BENCH-SHA256SUMS")
+    lines = []
+    for line in open(seal):
+        name = line.split(None, 1)[1].strip()
+        if "_leak_selftest" in name: continue  # written by score.py --selftest, never shipped
+        lines.append(f"{hashlib.sha256(open(os.path.join(DIST, 'bench', name), 'rb').read()).hexdigest()}  {name}\n")
+    open(seal, "w").write("".join(lines))
+    mf = os.path.join(DIST, "PUBLIC-MANIFEST.txt")
+    with open(mf, "w") as f:
+        for p in sorted(glob.glob(os.path.join(DIST, "**", "*"), recursive=True)):
+            if os.path.isfile(p) and not p.endswith("PUBLIC-MANIFEST.txt") and "__pycache__" not in p:
+                f.write(f"{hashlib.sha256(open(p, 'rb').read()).hexdigest()}  {os.path.getsize(p):>10}  {os.path.relpath(p, DIST)}\n")
     n = sum(len(fs) for _, _, fs in os.walk(DIST))
     print("dist-public/ ok:", n, "files")
 

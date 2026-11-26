@@ -1,13 +1,22 @@
 # Offline by default: everything regenerates from the pinned snapshot in raw/.
 # `make refresh` pulls a new snapshot from GitHub (network), then `make` again.
-WS := $(abspath ../..)
 PY := python3 -I
+
+# A public clone ships the derived tables but not the raw third-party pages (see FETCH.md).
+# HAVE_RAW is empty there; `make` then verifies the shipped files and rebuilds the benchmark,
+# and the census rules below are switched off so they cannot overwrite the shipped tables.
+HAVE_RAW := $(wildcard raw/pr-meta.json)
 
 # Latest refreshed snapshot (raw/snapshot-YYYY-MM-DD*), diffed against the pinned one; "none" if absent.
 LATEST := $(lastword $(sort $(wildcard raw/snapshot-2*)))
 SNAP ?= $(notdir $(LATEST))
 
+ifeq ($(HAVE_RAW),)
+all: verify-public bench
+	@echo "public clone: shipped files verified, benchmark rebuilt. The full census needs the raw pages; see FETCH.md."
+else
 all: verify-snapshot field/REPORT-CENSUS.md field/REPORT-FIELD.md out/prs.jsonl out/findings.classified.jsonl out/metrics.json out/snapshot-diff.json REPORT.md FIELD.md gold/blind-packet.md checksums
+endif
 
 verify-snapshot:
 	cd raw && sha256sum -c --quiet SHA256SUMS
@@ -21,8 +30,10 @@ verify-public:
 .PHONY: verify-public
 
 # field census (headline): offline from the sealed field/raw-census-2026-11-25/ (fetched by field/census.py)
+ifneq ($(HAVE_RAW),)
 field/REPORT-CENSUS.md: field/census_build.py field/census_report.py field/collect.py field/raw-census-2026-11-25/SHA256SUMS
 	nice -n 19 $(PY) field/census_build.py
+endif
 
 # field/: offline from field/prs.jsonl + field/raw-bodies-2026-11-25/ (fetched once by field/collect_bodies.py --fetch)
 field/REPORT-FIELD.md: field/report.py field/tauceti_types.py field/prs.jsonl field/raw-bodies-2026-11-25/SHA256SUMS
@@ -61,6 +72,7 @@ clean:
 
 # rerun from scratch twice and diff checksums
 check-determinism:
+	@test -n "$(HAVE_RAW)" || { echo "needs the raw pages (see FETCH.md); on a public clone use: make bench"; exit 1; }
 	$(MAKE) clean all >/dev/null && cp out/OUTPUT-SHA256SUMS out/.run1.sums
 	$(MAKE) clean all >/dev/null && diff out/.run1.sums out/OUTPUT-SHA256SUMS && echo "DETERMINISM: identical"
 
@@ -91,10 +103,11 @@ bench: field/REPORT-CENSUS.md
 	nice -n 19 $(PY) bench/baselines.py
 	nice -n 19 $(PY) bench/score.py --selftest
 	$(PY) bench/describe.py
-	cd bench && sha256sum data/*.jsonl data/manifest.json preds/*.jsonl results.json LEADERBOARD.md DESCRIPTIVES.md > BENCH-SHA256SUMS
+	cd bench && sha256sum data/*.jsonl data/manifest.json $$(ls preds/*.jsonl | grep -v _leak_selftest) results.json LEADERBOARD.md DESCRIPTIVES.md > BENCH-SHA256SUMS
 .PHONY: bench
 
 # shareable copy without private provenance; fails on any private pattern (see PRIVACY.md)
 public: all
+	@test -n "$(HAVE_RAW)" || { echo "needs the raw pages (see FETCH.md)"; exit 1; }
 	$(PY) pipeline/export_public.py
 .PHONY: public
