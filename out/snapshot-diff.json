@@ -1,0 +1,18 @@
+{
+ "bucket_changes": [],
+ "new": "snapshot-2026-11-25",
+ "new_generated": "2026-11-25 20:47Z",
+ "new_inline": 234,
+ "new_inline_resolved": 81,
+ "new_inline_with_thread": 234,
+ "new_prs": 64,
+ "new_rows": 334,
+ "old": "snapshot",
+ "old_generated": "2026-11-25 19:42Z",
+ "old_prs": 64,
+ "old_rows": 334,
+ "prs_added": [],
+ "prs_removed": [],
+ "rows_added": 1,
+ "rows_removed": 1
+}

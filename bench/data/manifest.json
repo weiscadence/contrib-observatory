@@ -1,0 +1,22 @@
+{
+ "canary": "RBB-CANARY 3f6c1e2a-9b7d-4c55-a1e8-0d2b6f94c7aa",
+ "census_end": "2026-11-25T00:00:00Z",
+ "cutoffs": [
+  "2026-07-01",
+  "2026-08-01",
+  "2026-09-01"
+ ],
+ "n_decoys": 200,
+ "n_instances": 57008,
+ "n_labelled": {
+  "M30": 42443,
+  "R": 3522,
+  "T7": 4264
+ },
+ "primary_cutoff": "2026-08-01",
+ "sources_sha256": {
+  "comments.jsonl": "9ef11dc48edf5b6fc1c54f6b8ad214b2089a468df2c57465e5cc8958a43edf9b",
+  "prs.jsonl": "d6d19eaaace009a79a9e72648b3b9344b6ed646ccfc8efd474dbdbc0563dbc3d"
+ },
+ "version": "rbb-v0"
+}

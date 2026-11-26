@@ -1,0 +1,532 @@
+{
+ "baseline_by_repo": {
+  "FLT · declared": {
+   "ci95": [
+    77.9,
+    96.2
+   ],
+   "landed": 38,
+   "median_human_comments": 0.0,
+   "median_ttm_days": 0.62,
+   "merge_rate": 90.5,
+   "open": 12,
+   "prs": 54,
+   "resolved_n": 42
+  },
+  "FLT · undeclared": {
+   "ci95": [
+    52.9,
+    97.8
+   ],
+   "landed": 7,
+   "median_human_comments": 0,
+   "median_ttm_days": 0.82,
+   "merge_rate": 87.5,
+   "open": 13,
+   "prs": 21,
+   "resolved_n": 8
+  },
+  "TauCeti · declared": {
+   "ci95": [
+    90.7,
+    99.3
+   ],
+   "landed": 72,
+   "median_human_comments": 0,
+   "median_ttm_days": 1.21,
+   "merge_rate": 97.3,
+   "open": 1,
+   "prs": 75,
+   "resolved_n": 74
+  },
+  "TauCeti · undeclared": {
+   "ci95": [
+    40.9,
+    92.9
+   ],
+   "landed": 6,
+   "median_human_comments": 0,
+   "median_ttm_days": 3.09,
+   "merge_rate": 75.0,
+   "open": 17,
+   "prs": 25,
+   "resolved_n": 8
+  },
+  "cslib · declared": {
+   "ci95": [
+    45.3,
+    93.7
+   ],
+   "landed": 7,
+   "median_human_comments": 0,
+   "median_ttm_days": 9.77,
+   "merge_rate": 77.8,
+   "open": 24,
+   "prs": 33,
+   "resolved_n": 9
+  },
+  "cslib · undeclared": {
+   "ci95": [
+    89.8,
+    100.0
+   ],
+   "landed": 34,
+   "median_human_comments": 1.0,
+   "median_ttm_days": 0.46,
+   "merge_rate": 100.0,
+   "open": 16,
+   "prs": 50,
+   "resolved_n": 34
+  },
+  "formal-conjectures · declared": {
+   "ci95": [
+    45.3,
+    93.7
+   ],
+   "landed": 7,
+   "median_human_comments": 2,
+   "median_ttm_days": 4.19,
+   "merge_rate": 77.8,
+   "open": 20,
+   "prs": 29,
+   "resolved_n": 9
+  },
+  "formal-conjectures · undeclared": {
+   "ci95": [
+    43.7,
+    83.7
+   ],
+   "landed": 12,
+   "median_human_comments": 2,
+   "median_ttm_days": 4.84,
+   "merge_rate": 66.7,
+   "open": 53,
+   "prs": 71,
+   "resolved_n": 18
+  },
+  "mathlib4 · declared": {
+   "ci95": [
+    25.0,
+    84.2
+   ],
+   "landed": 4,
+   "median_human_comments": 0.0,
+   "median_ttm_days": 3.31,
+   "merge_rate": 57.1,
+   "open": 23,
+   "prs": 30,
+   "resolved_n": 7
+  },
+  "mathlib4 · undeclared": {
+   "ci95": [
+    67.9,
+    95.5
+   ],
+   "landed": 20,
+   "median_human_comments": 1.0,
+   "median_ttm_days": 2.62,
+   "merge_rate": 87.0,
+   "open": 41,
+   "prs": 64,
+   "resolved_n": 23
+  },
+  "mpmath · declared": {
+   "ci95": [
+    64.0,
+    94.8
+   ],
+   "landed": 17,
+   "median_human_comments": 4,
+   "median_ttm_days": 3.8,
+   "merge_rate": 85.0,
+   "open": 1,
+   "prs": 21,
+   "resolved_n": 20
+  },
+  "mpmath · undeclared": {
+   "ci95": [
+    69.6,
+    87.5
+   ],
+   "landed": 60,
+   "median_human_comments": 1.0,
+   "median_ttm_days": 0.87,
+   "merge_rate": 80.0,
+   "open": 1,
+   "prs": 76,
+   "resolved_n": 75
+  },
+  "sympy · declared": {
+   "ci95": [
+    61.0,
+    87.9
+   ],
+   "landed": 27,
+   "median_human_comments": 0,
+   "median_ttm_days": 0.51,
+   "merge_rate": 77.1,
+   "open": 32,
+   "prs": 67,
+   "resolved_n": 35
+  },
+  "sympy · undeclared": {
+   "ci95": [
+    38.6,
+    79.7
+   ],
+   "landed": 11,
+   "median_human_comments": 1,
+   "median_ttm_days": 0.56,
+   "merge_rate": 61.1,
+   "open": 15,
+   "prs": 33,
+   "resolved_n": 18
+  }
+ },
+ "baseline_pooled": {
+  "declared (any)": {
+   "ci95": [
+    82.4,
+    91.6
+   ],
+   "landed": 172,
+   "median_human_comments": 0,
+   "median_ttm_days": 1.21,
+   "merge_rate": 87.8,
+   "open": 113,
+   "prs": 309,
+   "resolved_n": 196
+  },
+  "undeclared": {
+   "ci95": [
+    75.3,
+    86.5
+   ],
+   "landed": 150,
+   "median_human_comments": 1.0,
+   "median_ttm_days": 0.96,
+   "merge_rate": 81.5,
+   "open": 156,
+   "prs": 340,
+   "resolved_n": 184
+  }
+ },
+ "by_family": {
+  "aristotle": {
+   "ci95": [
+    46.8,
+    91.1
+   ],
+   "landed": 9,
+   "median_human_comments": 2,
+   "median_ttm_days": 1.5,
+   "merge_rate": 75.0,
+   "open": 31,
+   "prs": 43,
+   "resolved_n": 12
+  },
+  "claude": {
+   "ci95": [
+    77.9,
+    88.2
+   ],
+   "landed": 164,
+   "median_human_comments": 0,
+   "median_ttm_days": 1.2,
+   "merge_rate": 83.7,
+   "open": 217,
+   "prs": 413,
+   "resolved_n": 196
+  },
+  "codex/openai": {
+   "ci95": [
+    67.7,
+    88.0
+   ],
+   "landed": 47,
+   "median_human_comments": 1.0,
+   "median_ttm_days": 1.31,
+   "merge_rate": 79.7,
+   "open": 155,
+   "prs": 214,
+   "resolved_n": 59
+  },
+  "copilot": {
+   "ci95": [
+    43.8,
+    100.0
+   ],
+   "landed": 3,
+   "median_human_comments": 0.5,
+   "median_ttm_days": 0.5,
+   "merge_rate": 100.0,
+   "open": 1,
+   "prs": 4,
+   "resolved_n": 3
+  },
+  "cursor": {
+   "ci95": [
+    0.0,
+    79.3
+   ],
+   "landed": 0,
+   "median_human_comments": 1,
+   "median_ttm_days": null,
+   "merge_rate": 0.0,
+   "open": 6,
+   "prs": 7,
+   "resolved_n": 1
+  },
+  "deepseek": {
+   "ci95": [
+    0.0,
+    56.2
+   ],
+   "landed": 0,
+   "median_human_comments": 0,
+   "median_ttm_days": null,
+   "merge_rate": 0.0,
+   "open": 2,
+   "prs": 5,
+   "resolved_n": 3
+  },
+  "devin": {
+   "ci95": [
+    null,
+    null
+   ],
+   "landed": 0,
+   "median_human_comments": 0,
+   "median_ttm_days": null,
+   "merge_rate": null,
+   "open": 5,
+   "prs": 5,
+   "resolved_n": 0
+  },
+  "gemini/deepmind": {
+   "ci95": [
+    31.0,
+    73.8
+   ],
+   "landed": 9,
+   "median_human_comments": 0.0,
+   "median_ttm_days": 0.38,
+   "merge_rate": 52.9,
+   "open": 89,
+   "prs": 106,
+   "resolved_n": 17
+  },
+  "multiple": {
+   "ci95": [
+    43.6,
+    97.0
+   ],
+   "landed": 5,
+   "median_human_comments": 1,
+   "median_ttm_days": 4.88,
+   "merge_rate": 83.3,
+   "open": 39,
+   "prs": 45,
+   "resolved_n": 6
+  },
+  "unspecified-ai": {
+   "ci95": [
+    3.7,
+    37.9
+   ],
+   "landed": 2,
+   "median_human_comments": 0.5,
+   "median_ttm_days": 0.99,
+   "merge_rate": 13.3,
+   "open": 29,
+   "prs": 44,
+   "resolved_n": 15
+  }
+ },
+ "by_repo": {
+  "ImperialCollegeLondon/FLT · declared": {
+   "ci95": [
+    79.7,
+    95.9
+   ],
+   "landed": 48,
+   "median_human_comments": 0.0,
+   "median_ttm_days": 0.57,
+   "merge_rate": 90.6,
+   "open": 19,
+   "prs": 72,
+   "resolved_n": 53
+  },
+  "ImperialCollegeLondon/FLT · undeclared": {
+   "ci95": [
+    57.0,
+    93.4
+   ],
+   "landed": 13,
+   "median_human_comments": 0,
+   "median_ttm_days": 0.77,
+   "merge_rate": 81.2,
+   "open": 13,
+   "prs": 29,
+   "resolved_n": 16
+  },
+  "TauCetiProject/TauCeti · declared": {
+   "ci95": [
+    88.3,
+    98.1
+   ],
+   "landed": 79,
+   "median_human_comments": 0,
+   "median_ttm_days": 1.2,
+   "merge_rate": 95.2,
+   "open": 86,
+   "prs": 169,
+   "resolved_n": 83
+  },
+  "TauCetiProject/TauCeti · undeclared": {
+   "ci95": [
+    46.8,
+    91.1
+   ],
+   "landed": 9,
+   "median_human_comments": 0,
+   "median_ttm_days": 2.71,
+   "merge_rate": 75.0,
+   "open": 45,
+   "prs": 57,
+   "resolved_n": 12
+  },
+  "google-deepmind/formal-conjectures · declared": {
+   "ci95": [
+    77.0,
+    97.0
+   ],
+   "landed": 31,
+   "median_human_comments": 2,
+   "median_ttm_days": 2.46,
+   "merge_rate": 91.2,
+   "open": 113,
+   "prs": 147,
+   "resolved_n": 34
+  },
+  "google-deepmind/formal-conjectures · undeclared": {
+   "ci95": [
+    54.3,
+    85.3
+   ],
+   "landed": 21,
+   "median_human_comments": 2.0,
+   "median_ttm_days": 4.42,
+   "merge_rate": 72.4,
+   "open": 91,
+   "prs": 120,
+   "resolved_n": 29
+  },
+  "leanprover-community/mathlib4 · declared": {
+   "ci95": [
+    13.2,
+    37.7
+   ],
+   "landed": 10,
+   "median_human_comments": 0,
+   "median_ttm_days": 1.76,
+   "merge_rate": 23.3,
+   "open": 176,
+   "prs": 219,
+   "resolved_n": 43
+  },
+  "leanprover-community/mathlib4 · undeclared": {
+   "ci95": [
+    65.3,
+    93.6
+   ],
+   "landed": 21,
+   "median_human_comments": 2.0,
+   "median_ttm_days": 2.3,
+   "merge_rate": 84.0,
+   "open": 63,
+   "prs": 88,
+   "resolved_n": 25
+  },
+  "leanprover/cslib · declared": {
+   "ci95": [
+    52.1,
+    83.3
+   ],
+   "landed": 21,
+   "median_human_comments": 1,
+   "median_ttm_days": 4.88,
+   "merge_rate": 70.0,
+   "open": 61,
+   "prs": 91,
+   "resolved_n": 30
+  },
+  "leanprover/cslib · undeclared": {
+   "ci95": [
+    88.4,
+    99.6
+   ],
+   "landed": 44,
+   "median_human_comments": 2.0,
+   "median_ttm_days": 1.0,
+   "merge_rate": 97.8,
+   "open": 25,
+   "prs": 70,
+   "resolved_n": 45
+  },
+  "mpmath/mpmath · declared": {
+   "ci95": [
+    61.5,
+    92.7
+   ],
+   "landed": 18,
+   "median_human_comments": 4,
+   "median_ttm_days": 3.63,
+   "merge_rate": 81.8,
+   "open": 1,
+   "prs": 23,
+   "resolved_n": 22
+  },
+  "mpmath/mpmath · undeclared": {
+   "ci95": [
+    70.0,
+    87.7
+   ],
+   "landed": 61,
+   "median_human_comments": 1,
+   "median_ttm_days": 0.88,
+   "merge_rate": 80.3,
+   "open": 1,
+   "prs": 77,
+   "resolved_n": 76
+  },
+  "sympy/sympy · declared": {
+   "ci95": [
+    53.8,
+    79.6
+   ],
+   "landed": 32,
+   "median_human_comments": 0,
+   "median_ttm_days": 0.54,
+   "merge_rate": 68.1,
+   "open": 118,
+   "prs": 165,
+   "resolved_n": 47
+  },
+  "sympy/sympy · undeclared": {
+   "ci95": [
+    23.7,
+    56.2
+   ],
+   "landed": 12,
+   "median_human_comments": 1,
+   "median_ttm_days": 0.56,
+   "merge_rate": 38.7,
+   "open": 60,
+   "prs": 91,
+   "resolved_n": 31
+  }
+ },
+ "n_bot_authored": 78,
+ "n_rows": 1496
+}

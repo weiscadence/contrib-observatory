@@ -1,0 +1,78 @@
+{
+ "collected": "2026-11-25T20:42Z",
+ "method": "gh api: repos/R/contents/.github/workflows (default branch, 2026-11-25), the workflow file at the PR-run head_sha, lakefile options, repos/R/commits/HEAD_SHA/check-runs, and the added lines of repos/R/pulls/N/files grepped for sorry|admit|native_decide|axiom. Hand-collected",
+ "prs": {
+  "Verified-zkEVM/clean#515": {
+   "conclusion": "success",
+   "head_sha": "b0a530fc4cca75eefd721d601fd2bf723ab83661",
+   "sorry_added_in_diff": 0,
+   "typecheck_job": "build",
+   "typecheck_run": "https://github.com/Verified-zkEVM/clean/actions/runs/45288577518/job/138488408554",
+   "workflow_at_head": ".github/workflows/ci.yml (build-args --wfail at head_sha)"
+  },
+  "leanprover-community/physlib#2168": {
+   "conclusion": "success",
+   "head_sha": "6b22d2df99977eb43f541a4ad9913e5608303d4f",
+   "sorry_added_in_diff": 0,
+   "typecheck_job": "Lean based style linters",
+   "typecheck_run": "https://github.com/leanprover-community/physlib/actions/runs/45245907958/job/138025060984",
+   "workflow_at_head": ".github/workflows/build.yml (lake build -KCI --iofail at head_sha)"
+  },
+  "leanprover/cslib#1242": {
+   "conclusion": "success",
+   "head_sha": "9120789852a31bb92e85b6ffce084ec5345522f1",
+   "sorry_added_in_diff": 0,
+   "typecheck_job": "ci-checks",
+   "typecheck_run": "https://github.com/leanprover/cslib/actions/runs/44356457773/job/134985758687",
+   "workflow_at_head": ".github/workflows/lean_action_ci.yml (--wfail --iofail at head_sha)"
+  },
+  "leanprover/cslib#1261": {
+   "conclusion": "success",
+   "head_sha": "a4b7b8c6321ca6957b4d22333c7d00687dfd3c45",
+   "sorry_added_in_diff": 0,
+   "typecheck_job": "ci-checks",
+   "typecheck_run": "https://github.com/leanprover/cslib/actions/runs/44557595415/job/135677770741",
+   "workflow_at_head": ".github/workflows/lean_action_ci.yml (--wfail --iofail at head_sha)"
+  }
+ },
+ "repos": {
+  "ImperialCollegeLondon/FLT": {
+   "evidence": "lean-action with TEST_ARGS=--iofail on pull_request; lakefile.toml:14-15 `warn.sorry = false` (the FLT project is sorry-scaffolded by design).",
+   "sorry_blocked": false,
+   "typecheck": true,
+   "workflow": ".github/workflows/blueprint.yml"
+  },
+  "TauCetiProject/TauCeti": {
+   "evidence": "TauCetiTools ci.yml runs `lake build` then 'Shared ownership and axiom audits'; TauCeti lakefile.toml:43-48 `lake exe axioms` rejects any axiom outside the standard allowlist (catches sorry, native_decide). pr-build.yml:1777 audits the candidate (duplicates, axioms).",
+   "note": "Checked at default branch only, not at each PR's merge time.",
+   "sorry_blocked": true,
+   "typecheck": true,
+   "workflow": ".github/workflows/ci.yml + pr-build.yml (both call TauCetiProject/TauCetiTools/.github/workflows/{ci,pr-build}.yml@main)"
+  },
+  "Verified-zkEVM/clean": {
+   "evidence": "lean-action build-args \"--wfail\" (line 24); lakefile.lean sets no warn.sorry option.",
+   "sorry_blocked": true,
+   "typecheck": true,
+   "workflow": ".github/workflows/ci.yml"
+  },
+  "google-deepmind/formal-conjectures": {
+   "evidence": "lakefile.toml:47-48 and :54-55 `warn.sorry = false`: conjecture statements are sorry by design.",
+   "sorry_blocked": false,
+   "typecheck": true,
+   "workflow": ".github/workflows/build-and-docs.yml"
+  },
+  "leanprover-community/physlib": {
+   "evidence": "build.yml:68 runs `lake build -KCI --iofail` (fail level = info), so a sorry warning fails the build. The earlier counter-evidence (QuantumInfo/ForMathlib/Misc.lean:30,34) was wrong: those sorries sit inside a /- -/ block comment (lines 22-37). Corrected 2026-11-25",
+   "note": "corrected: sorry IS blocked",
+   "sorry_blocked": true,
+   "typecheck": true,
+   "workflow": ".github/workflows/build.yml"
+  },
+  "leanprover/cslib": {
+   "evidence": "lean-action build-args \"--wfail --iofail\" (line 18): the `declaration uses 'sorry'` warning fails the build; lakefile.toml does not disable warn.sorry.",
+   "sorry_blocked": true,
+   "typecheck": true,
+   "workflow": ".github/workflows/lean_action_ci.yml"
+  }
+ }
+}

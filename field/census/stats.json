@@ -1,0 +1,5501 @@
+{
+ "ask_by_authorfam_model": {
+  "claude|agy/gemini-3.7-flash-high": {
+   "ci": [
+    0.0456,
+    0.6994
+   ],
+   "k": 1,
+   "n": 4,
+   "p": 0.25,
+   "small": true
+  },
+  "claude|agy/gemini-3.8-flash-high": {
+   "ci": [
+    0.2065,
+    1.0
+   ],
+   "k": 1,
+   "n": 1,
+   "p": 1.0,
+   "small": true
+  },
+  "claude|antigravity/Gemini 4 Carbon": {
+   "ci": [
+    0.9134,
+    0.9695
+   ],
+   "k": 238,
+   "n": 251,
+   "p": 0.9482,
+   "small": false
+  },
+  "claude|antigravity/Gemini 4 Hydrogen": {
+   "ci": [
+    0.7412,
+    1.0
+   ],
+   "k": 11,
+   "n": 11,
+   "p": 1.0,
+   "small": false
+  },
+  "claude|claude/claude-fable-5-1": {
+   "ci": [
+    0.4237,
+    0.8732
+   ],
+   "k": 9,
+   "n": 13,
+   "p": 0.6923,
+   "small": false
+  },
+  "claude|claude/claude-opus-4-8": {
+   "ci": [
+    0.2065,
+    1.0
+   ],
+   "k": 1,
+   "n": 1,
+   "p": 1.0,
+   "small": true
+  },
+  "claude|claude/claude-opus-5": {
+   "ci": [
+    0.8568,
+    0.9552
+   ],
+   "k": 113,
+   "n": 123,
+   "p": 0.9187,
+   "small": false
+  },
+  "claude|claude/claude-opus-5-5": {
+   "ci": [
+    0.7497,
+    0.8909
+   ],
+   "k": 89,
+   "n": 107,
+   "p": 0.8318,
+   "small": false
+  },
+  "claude|codex/gpt-5.5": {
+   "ci": [
+    0.1381,
+    0.6094
+   ],
+   "k": 4,
+   "n": 12,
+   "p": 0.3333,
+   "small": false
+  },
+  "claude|codex/gpt-5.6-sol": {
+   "ci": [
+    0.4285,
+    0.5217
+   ],
+   "k": 208,
+   "n": 438,
+   "p": 0.4749,
+   "small": false
+  },
+  "claude|codex/gpt-5.6-terra": {
+   "ci": [
+    0.6666,
+    0.9525
+   ],
+   "k": 19,
+   "n": 22,
+   "p": 0.8636,
+   "small": false
+  },
+  "claude|codex/gpt-6-astra": {
+   "ci": [
+    0.0257,
+    0.5131
+   ],
+   "k": 1,
+   "n": 7,
+   "p": 0.1429,
+   "small": true
+  },
+  "claude|codex/gpt-6-sol": {
+   "ci": [
+    0.0,
+    0.1759
+   ],
+   "k": 0,
+   "n": 18,
+   "p": 0.0,
+   "small": false
+  },
+  "claude|codex/gpt-6.1-sol": {
+   "ci": [
+    0.4443,
+    0.573
+   ],
+   "k": 116,
+   "n": 228,
+   "p": 0.5088,
+   "small": false
+  },
+  "claude|codex/gpt-6.2-astra": {
+   "ci": [
+    0.782,
+    0.9919
+   ],
+   "k": 21,
+   "n": 22,
+   "p": 0.9545,
+   "small": false
+  },
+  "claude|codex/gpt-6.2-sol": {
+   "ci": [
+    0.8713,
+    1.0
+   ],
+   "k": 26,
+   "n": 26,
+   "p": 1.0,
+   "small": false
+  },
+  "claude|pi-codex/gpt-6.1-sol": {
+   "ci": [
+    0.5036,
+    0.6156
+   ],
+   "k": 167,
+   "n": 298,
+   "p": 0.5604,
+   "small": false
+  },
+  "claude|pi-codex/gpt-6.2-sol": {
+   "ci": [
+    0.6878,
+    0.8751
+   ],
+   "k": 55,
+   "n": 69,
+   "p": 0.7971,
+   "small": false
+  },
+  "codex/openai|agy/gemini-3.7-flash-high": {
+   "ci": [
+    0.0,
+    0.7935
+   ],
+   "k": 0,
+   "n": 1,
+   "p": 0.0,
+   "small": true
+  },
+  "codex/openai|antigravity/Gemini 4 Carbon": {
+   "ci": [
+    0.8602,
+    0.9885
+   ],
+   "k": 46,
+   "n": 48,
+   "p": 0.9583,
+   "small": false
+  },
+  "codex/openai|claude/claude-opus-4-8": {
+   "ci": [
+    0.0,
+    0.6576
+   ],
+   "k": 0,
+   "n": 2,
+   "p": 0.0,
+   "small": true
+  },
+  "codex/openai|claude/claude-opus-5": {
+   "ci": [
+    0.8348,
+    0.979
+   ],
+   "k": 46,
+   "n": 49,
+   "p": 0.9388,
+   "small": false
+  },
+  "codex/openai|claude/claude-opus-5-5": {
+   "ci": [
+    0.5397,
+    0.8093
+   ],
+   "k": 29,
+   "n": 42,
+   "p": 0.6905,
+   "small": false
+  },
+  "codex/openai|codex/gpt-5.6-sol": {
+   "ci": [
+    0.5189,
+    0.6412
+   ],
+   "k": 143,
+   "n": 246,
+   "p": 0.5813,
+   "small": false
+  },
+  "codex/openai|codex/gpt-5.6-terra": {
+   "ci": [
+    0.8794,
+    1.0
+   ],
+   "k": 28,
+   "n": 28,
+   "p": 1.0,
+   "small": false
+  },
+  "codex/openai|codex/gpt-6-astra": {
+   "ci": [
+    0.0,
+    0.6576
+   ],
+   "k": 0,
+   "n": 2,
+   "p": 0.0,
+   "small": true
+  },
+  "codex/openai|codex/gpt-6-sol": {
+   "ci": [
+    0.0659,
+    0.4301
+   ],
+   "k": 3,
+   "n": 16,
+   "p": 0.1875,
+   "small": false
+  },
+  "codex/openai|codex/gpt-6.1-sol": {
+   "ci": [
+    0.2912,
+    0.5779
+   ],
+   "k": 18,
+   "n": 42,
+   "p": 0.4286,
+   "small": false
+  },
+  "codex/openai|pi-codex/gpt-6.1-sol": {
+   "ci": [
+    0.4079,
+    0.7784
+   ],
+   "k": 14,
+   "n": 23,
+   "p": 0.6087,
+   "small": false
+  },
+  "codex/openai|pi-codex/gpt-6.2-sol": {
+   "ci": [
+    0.7719,
+    1.0
+   ],
+   "k": 13,
+   "n": 13,
+   "p": 1.0,
+   "small": false
+  },
+  "copilot|antigravity/Gemini 4 Carbon": {
+   "ci": [
+    0.6097,
+    1.0
+   ],
+   "k": 6,
+   "n": 6,
+   "p": 1.0,
+   "small": true
+  },
+  "copilot|claude/claude-opus-5-5": {
+   "ci": [
+    0.0945,
+    0.9055
+   ],
+   "k": 1,
+   "n": 2,
+   "p": 0.5,
+   "small": true
+  },
+  "copilot|codex/gpt-5.6-terra": {
+   "ci": [
+    0.2065,
+    1.0
+   ],
+   "k": 1,
+   "n": 1,
+   "p": 1.0,
+   "small": true
+  },
+  "copilot|codex/gpt-6.1-sol": {
+   "ci": [
+    0.2127,
+    0.7199
+   ],
+   "k": 5,
+   "n": 11,
+   "p": 0.4545,
+   "small": false
+  },
+  "copilot|pi-codex/gpt-6.1-sol": {
+   "ci": [
+    0.4385,
+    1.0
+   ],
+   "k": 3,
+   "n": 3,
+   "p": 1.0,
+   "small": true
+  },
+  "copilot|pi-codex/gpt-6.2-sol": {
+   "ci": [
+    0.4385,
+    1.0
+   ],
+   "k": 3,
+   "n": 3,
+   "p": 1.0,
+   "small": true
+  },
+  "gemini/deepmind|antigravity/Gemini 4 Carbon": {
+   "ci": [
+    0.9552,
+    1.0
+   ],
+   "k": 82,
+   "n": 82,
+   "p": 1.0,
+   "small": false
+  },
+  "gemini/deepmind|claude/claude-opus-5-5": {
+   "ci": [
+    0.9525,
+    1.0
+   ],
+   "k": 77,
+   "n": 77,
+   "p": 1.0,
+   "small": false
+  },
+  "gemini/deepmind|codex/gpt-5.6-terra": {
+   "ci": [
+    0.7412,
+    1.0
+   ],
+   "k": 11,
+   "n": 11,
+   "p": 1.0,
+   "small": false
+  },
+  "gemini/deepmind|codex/gpt-6.1-sol": {
+   "ci": [
+    0.8157,
+    1.0
+   ],
+   "k": 17,
+   "n": 17,
+   "p": 1.0,
+   "small": false
+  },
+  "gemini/deepmind|codex/gpt-6.2-astra": {
+   "ci": [
+    0.6756,
+    1.0
+   ],
+   "k": 8,
+   "n": 8,
+   "p": 1.0,
+   "small": true
+  },
+  "gemini/deepmind|codex/gpt-6.2-sol": {
+   "ci": [
+    0.7225,
+    1.0
+   ],
+   "k": 10,
+   "n": 10,
+   "p": 1.0,
+   "small": false
+  },
+  "gemini/deepmind|pi-codex/gpt-6.1-sol": {
+   "ci": [
+    0.7008,
+    0.8944
+   ],
+   "k": 49,
+   "n": 60,
+   "p": 0.8167,
+   "small": false
+  },
+  "gemini/deepmind|pi-codex/gpt-6.2-sol": {
+   "ci": [
+    0.8602,
+    0.9885
+   ],
+   "k": 46,
+   "n": 48,
+   "p": 0.9583,
+   "small": false
+  },
+  "undeclared|agy/gemini-3.6-flash-high": {
+   "ci": [
+    0.0615,
+    0.7923
+   ],
+   "k": 1,
+   "n": 3,
+   "p": 0.3333,
+   "small": true
+  },
+  "undeclared|antigravity/Gemini 4 Carbon": {
+   "ci": [
+    0.8563,
+    0.9819
+   ],
+   "k": 54,
+   "n": 57,
+   "p": 0.9474,
+   "small": false
+  },
+  "undeclared|claude/claude-opus-5": {
+   "ci": [
+    0.883,
+    1.0
+   ],
+   "k": 29,
+   "n": 29,
+   "p": 1.0,
+   "small": false
+  },
+  "undeclared|claude/claude-opus-5-5": {
+   "ci": [
+    0.836,
+    0.9585
+   ],
+   "k": 76,
+   "n": 83,
+   "p": 0.9157,
+   "small": false
+  },
+  "undeclared|codex/gpt-5.6-sol": {
+   "ci": [
+    0.503,
+    0.6933
+   ],
+   "k": 59,
+   "n": 98,
+   "p": 0.602,
+   "small": false
+  },
+  "undeclared|codex/gpt-5.6-terra": {
+   "ci": [
+    0.5101,
+    1.0
+   ],
+   "k": 4,
+   "n": 4,
+   "p": 1.0,
+   "small": true
+  },
+  "undeclared|codex/gpt-6-sol": {
+   "ci": [
+    0.2065,
+    1.0
+   ],
+   "k": 1,
+   "n": 1,
+   "p": 1.0,
+   "small": true
+  },
+  "undeclared|codex/gpt-6.1-sol": {
+   "ci": [
+    0.6443,
+    0.8774
+   ],
+   "k": 36,
+   "n": 46,
+   "p": 0.7826,
+   "small": false
+  },
+  "undeclared|codex/gpt-6.2-astra": {
+   "ci": [
+    0.6457,
+    1.0
+   ],
+   "k": 7,
+   "n": 7,
+   "p": 1.0,
+   "small": true
+  },
+  "undeclared|pi-codex/gpt-6.1-sol": {
+   "ci": [
+    0.2801,
+    0.7873
+   ],
+   "k": 6,
+   "n": 11,
+   "p": 0.5455,
+   "small": false
+  },
+  "undeclared|pi-codex/gpt-6.2-sol": {
+   "ci": [
+    0.6457,
+    1.0
+   ],
+   "k": 7,
+   "n": 7,
+   "p": 1.0,
+   "small": true
+  }
+ },
+ "ask_by_model": {
+  "agy/gemini-3.6-flash-high": {
+   "ci": [
+    0.0615,
+    0.7923
+   ],
+   "k": 1,
+   "n": 3,
+   "p": 0.3333,
+   "small": true
+  },
+  "agy/gemini-3.7-flash-high": {
+   "ci": [
+    0.0362,
+    0.6245
+   ],
+   "k": 1,
+   "n": 5,
+   "p": 0.2,
+   "small": true
+  },
+  "agy/gemini-3.8-flash-high": {
+   "ci": [
+    0.2065,
+    1.0
+   ],
+   "k": 1,
+   "n": 1,
+   "p": 1.0,
+   "small": true
+  },
+  "antigravity/Gemini 4 Carbon": {
+   "ci": [
+    0.9368,
+    0.9742
+   ],
+   "k": 426,
+   "n": 444,
+   "p": 0.9595,
+   "small": false
+  },
+  "antigravity/Gemini 4 Hydrogen": {
+   "ci": [
+    0.7412,
+    1.0
+   ],
+   "k": 11,
+   "n": 11,
+   "p": 1.0,
+   "small": false
+  },
+  "claude/claude-fable-5-1": {
+   "ci": [
+    0.4237,
+    0.8732
+   ],
+   "k": 9,
+   "n": 13,
+   "p": 0.6923,
+   "small": false
+  },
+  "claude/claude-opus-4-8": {
+   "ci": [
+    0.0615,
+    0.7923
+   ],
+   "k": 1,
+   "n": 3,
+   "p": 0.3333,
+   "small": true
+  },
+  "claude/claude-opus-5": {
+   "ci": [
+    0.8925,
+    0.9618
+   ],
+   "k": 188,
+   "n": 201,
+   "p": 0.9353,
+   "small": false
+  },
+  "claude/claude-opus-5-5": {
+   "ci": [
+    0.8332,
+    0.9069
+   ],
+   "k": 272,
+   "n": 311,
+   "p": 0.8746,
+   "small": false
+  },
+  "codex/gpt-5.5": {
+   "ci": [
+    0.1381,
+    0.6094
+   ],
+   "k": 4,
+   "n": 12,
+   "p": 0.3333,
+   "small": false
+  },
+  "codex/gpt-5.6-sol": {
+   "ci": [
+    0.4893,
+    0.5591
+   ],
+   "k": 410,
+   "n": 782,
+   "p": 0.5243,
+   "small": false
+  },
+  "codex/gpt-5.6-terra": {
+   "ci": [
+    0.8747,
+    0.9844
+   ],
+   "k": 63,
+   "n": 66,
+   "p": 0.9545,
+   "small": false
+  },
+  "codex/gpt-6-astra": {
+   "ci": [
+    0.0199,
+    0.435
+   ],
+   "k": 1,
+   "n": 9,
+   "p": 0.1111,
+   "small": true
+  },
+  "codex/gpt-6-sol": {
+   "ci": [
+    0.0454,
+    0.2595
+   ],
+   "k": 4,
+   "n": 35,
+   "p": 0.1143,
+   "small": false
+  },
+  "codex/gpt-6.1-sol": {
+   "ci": [
+    0.5053,
+    0.6097
+   ],
+   "k": 192,
+   "n": 344,
+   "p": 0.5581,
+   "small": false
+  },
+  "codex/gpt-6.2-astra": {
+   "ci": [
+    0.8618,
+    0.9952
+   ],
+   "k": 36,
+   "n": 37,
+   "p": 0.973,
+   "small": false
+  },
+  "codex/gpt-6.2-sol": {
+   "ci": [
+    0.9036,
+    1.0
+   ],
+   "k": 36,
+   "n": 36,
+   "p": 1.0,
+   "small": false
+  },
+  "pi-codex/gpt-6.1-sol": {
+   "ci": [
+    0.5561,
+    0.652
+   ],
+   "k": 239,
+   "n": 395,
+   "p": 0.6051,
+   "small": false
+  },
+  "pi-codex/gpt-6.2-sol": {
+   "ci": [
+    0.8224,
+    0.9284
+   ],
+   "k": 124,
+   "n": 140,
+   "p": 0.8857,
+   "small": false
+  }
+ },
+ "ask_by_model_rubric": {
+  "agy/gemini-3.6-flash-high|api-design": {
+   "ci": [
+    0.0,
+    0.7935
+   ],
+   "k": 0,
+   "n": 1,
+   "p": 0.0,
+   "small": true
+  },
+  "agy/gemini-3.6-flash-high|generality": {
+   "ci": [
+    0.0,
+    0.7935
+   ],
+   "k": 0,
+   "n": 1,
+   "p": 0.0,
+   "small": true
+  },
+  "agy/gemini-3.6-flash-high|placement": {
+   "ci": [
+    0.2065,
+    1.0
+   ],
+   "k": 1,
+   "n": 1,
+   "p": 1.0,
+   "small": true
+  },
+  "agy/gemini-3.7-flash-high|documentation": {
+   "ci": [
+    0.0945,
+    0.9055
+   ],
+   "k": 1,
+   "n": 2,
+   "p": 0.5,
+   "small": true
+  },
+  "agy/gemini-3.7-flash-high|placement": {
+   "ci": [
+    0.0,
+    0.7935
+   ],
+   "k": 0,
+   "n": 1,
+   "p": 0.0,
+   "small": true
+  },
+  "agy/gemini-3.7-flash-high|proof-quality": {
+   "ci": [
+    0.0,
+    0.7935
+   ],
+   "k": 0,
+   "n": 1,
+   "p": 0.0,
+   "small": true
+  },
+  "agy/gemini-3.7-flash-high|reuse": {
+   "ci": [
+    0.0,
+    0.7935
+   ],
+   "k": 0,
+   "n": 1,
+   "p": 0.0,
+   "small": true
+  },
+  "agy/gemini-3.8-flash-high|correctness": {
+   "ci": [
+    0.2065,
+    1.0
+   ],
+   "k": 1,
+   "n": 1,
+   "p": 1.0,
+   "small": true
+  },
+  "antigravity/Gemini 4 Carbon|api-design": {
+   "ci": [
+    0.8174,
+    0.9534
+   ],
+   "k": 67,
+   "n": 74,
+   "p": 0.9054,
+   "small": false
+  },
+  "antigravity/Gemini 4 Carbon|attribution": {
+   "ci": [
+    0.7412,
+    1.0
+   ],
+   "k": 11,
+   "n": 11,
+   "p": 1.0,
+   "small": false
+  },
+  "antigravity/Gemini 4 Carbon|correctness": {
+   "ci": [
+    0.8241,
+    1.0
+   ],
+   "k": 18,
+   "n": 18,
+   "p": 1.0,
+   "small": false
+  },
+  "antigravity/Gemini 4 Carbon|documentation": {
+   "ci": [
+    0.8515,
+    0.9813
+   ],
+   "k": 52,
+   "n": 55,
+   "p": 0.9455,
+   "small": false
+  },
+  "antigravity/Gemini 4 Carbon|generality": {
+   "ci": [
+    0.8769,
+    0.9801
+   ],
+   "k": 75,
+   "n": 79,
+   "p": 0.9494,
+   "small": false
+  },
+  "antigravity/Gemini 4 Carbon|naming": {
+   "ci": [
+    0.8316,
+    0.9785
+   ],
+   "k": 45,
+   "n": 48,
+   "p": 0.9375,
+   "small": false
+  },
+  "antigravity/Gemini 4 Carbon|placement": {
+   "ci": [
+    0.891,
+    0.9963
+   ],
+   "k": 47,
+   "n": 48,
+   "p": 0.9792,
+   "small": false
+  },
+  "antigravity/Gemini 4 Carbon|proof-quality": {
+   "ci": [
+    0.9312,
+    1.0
+   ],
+   "k": 52,
+   "n": 52,
+   "p": 1.0,
+   "small": false
+  },
+  "antigravity/Gemini 4 Carbon|reuse": {
+   "ci": [
+    0.9286,
+    1.0
+   ],
+   "k": 50,
+   "n": 50,
+   "p": 1.0,
+   "small": false
+  },
+  "antigravity/Gemini 4 Carbon|scope": {
+   "ci": [
+    0.7008,
+    1.0
+   ],
+   "k": 9,
+   "n": 9,
+   "p": 1.0,
+   "small": true
+  },
+  "antigravity/Gemini 4 Hydrogen|api-design": {
+   "ci": [
+    0.3424,
+    1.0
+   ],
+   "k": 2,
+   "n": 2,
+   "p": 1.0,
+   "small": true
+  },
+  "antigravity/Gemini 4 Hydrogen|documentation": {
+   "ci": [
+    0.2065,
+    1.0
+   ],
+   "k": 1,
+   "n": 1,
+   "p": 1.0,
+   "small": true
+  },
+  "antigravity/Gemini 4 Hydrogen|generality": {
+   "ci": [
+    0.3424,
+    1.0
+   ],
+   "k": 2,
+   "n": 2,
+   "p": 1.0,
+   "small": true
+  },
+  "antigravity/Gemini 4 Hydrogen|placement": {
+   "ci": [
+    0.3424,
+    1.0
+   ],
+   "k": 2,
+   "n": 2,
+   "p": 1.0,
+   "small": true
+  },
+  "antigravity/Gemini 4 Hydrogen|proof-quality": {
+   "ci": [
+    0.2065,
+    1.0
+   ],
+   "k": 1,
+   "n": 1,
+   "p": 1.0,
+   "small": true
+  },
+  "antigravity/Gemini 4 Hydrogen|reuse": {
+   "ci": [
+    0.3424,
+    1.0
+   ],
+   "k": 2,
+   "n": 2,
+   "p": 1.0,
+   "small": true
+  },
+  "antigravity/Gemini 4 Hydrogen|scope": {
+   "ci": [
+    0.2065,
+    1.0
+   ],
+   "k": 1,
+   "n": 1,
+   "p": 1.0,
+   "small": true
+  },
+  "claude/claude-fable-5-1|api-design": {
+   "ci": [
+    0.4385,
+    1.0
+   ],
+   "k": 3,
+   "n": 3,
+   "p": 1.0,
+   "small": true
+  },
+  "claude/claude-fable-5-1|attribution": {
+   "ci": [
+    0.2065,
+    1.0
+   ],
+   "k": 1,
+   "n": 1,
+   "p": 1.0,
+   "small": true
+  },
+  "claude/claude-fable-5-1|naming": {
+   "ci": [
+    0.0,
+    0.7935
+   ],
+   "k": 0,
+   "n": 1,
+   "p": 0.0,
+   "small": true
+  },
+  "claude/claude-fable-5-1|placement": {
+   "ci": [
+    0.0945,
+    0.9055
+   ],
+   "k": 1,
+   "n": 2,
+   "p": 0.5,
+   "small": true
+  },
+  "claude/claude-fable-5-1|proof-quality": {
+   "ci": [
+    0.2077,
+    0.9385
+   ],
+   "k": 2,
+   "n": 3,
+   "p": 0.6667,
+   "small": true
+  },
+  "claude/claude-fable-5-1|reuse": {
+   "ci": [
+    0.2077,
+    0.9385
+   ],
+   "k": 2,
+   "n": 3,
+   "p": 0.6667,
+   "small": true
+  },
+  "claude/claude-opus-4-8|api-design": {
+   "ci": [
+    0.0,
+    0.7935
+   ],
+   "k": 0,
+   "n": 1,
+   "p": 0.0,
+   "small": true
+  },
+  "claude/claude-opus-4-8|naming": {
+   "ci": [
+    0.0,
+    0.7935
+   ],
+   "k": 0,
+   "n": 1,
+   "p": 0.0,
+   "small": true
+  },
+  "claude/claude-opus-4-8|reuse": {
+   "ci": [
+    0.2065,
+    1.0
+   ],
+   "k": 1,
+   "n": 1,
+   "p": 1.0,
+   "small": true
+  },
+  "claude/claude-opus-5-5|api-design": {
+   "ci": [
+    0.7782,
+    0.9423
+   ],
+   "k": 53,
+   "n": 60,
+   "p": 0.8833,
+   "small": false
+  },
+  "claude/claude-opus-5-5|attribution": {
+   "ci": [
+    0.3424,
+    1.0
+   ],
+   "k": 2,
+   "n": 2,
+   "p": 1.0,
+   "small": true
+  },
+  "claude/claude-opus-5-5|correctness": {
+   "ci": [
+    0.2065,
+    1.0
+   ],
+   "k": 1,
+   "n": 1,
+   "p": 1.0,
+   "small": true
+  },
+  "claude/claude-opus-5-5|documentation": {
+   "ci": [
+    0.6647,
+    0.9385
+   ],
+   "k": 22,
+   "n": 26,
+   "p": 0.8462,
+   "small": false
+  },
+  "claude/claude-opus-5-5|generality": {
+   "ci": [
+    0.6497,
+    0.9025
+   ],
+   "k": 29,
+   "n": 36,
+   "p": 0.8056,
+   "small": false
+  },
+  "claude/claude-opus-5-5|naming": {
+   "ci": [
+    0.8111,
+    0.9932
+   ],
+   "k": 25,
+   "n": 26,
+   "p": 0.9615,
+   "small": false
+  },
+  "claude/claude-opus-5-5|placement": {
+   "ci": [
+    0.6851,
+    0.943
+   ],
+   "k": 24,
+   "n": 28,
+   "p": 0.8571,
+   "small": false
+  },
+  "claude/claude-opus-5-5|proof-quality": {
+   "ci": [
+    0.7745,
+    0.9269
+   ],
+   "k": 66,
+   "n": 76,
+   "p": 0.8684,
+   "small": false
+  },
+  "claude/claude-opus-5-5|quality-pass": {
+   "ci": [
+    0.3424,
+    1.0
+   ],
+   "k": 2,
+   "n": 2,
+   "p": 1.0,
+   "small": true
+  },
+  "claude/claude-opus-5-5|reuse": {
+   "ci": [
+    0.7742,
+    0.9471
+   ],
+   "k": 47,
+   "n": 53,
+   "p": 0.8868,
+   "small": false
+  },
+  "claude/claude-opus-5-5|scope": {
+   "ci": [
+    0.2065,
+    1.0
+   ],
+   "k": 1,
+   "n": 1,
+   "p": 1.0,
+   "small": true
+  },
+  "claude/claude-opus-5|api-design": {
+   "ci": [
+    0.8754,
+    1.0
+   ],
+   "k": 27,
+   "n": 27,
+   "p": 1.0,
+   "small": false
+  },
+  "claude/claude-opus-5|attribution": {
+   "ci": [
+    0.6853,
+    0.9873
+   ],
+   "k": 13,
+   "n": 14,
+   "p": 0.9286,
+   "small": false
+  },
+  "claude/claude-opus-5|correctness": {
+   "ci": [
+    0.4385,
+    1.0
+   ],
+   "k": 3,
+   "n": 3,
+   "p": 1.0,
+   "small": true
+  },
+  "claude/claude-opus-5|documentation": {
+   "ci": [
+    0.7804,
+    0.9809
+   ],
+   "k": 27,
+   "n": 29,
+   "p": 0.931,
+   "small": false
+  },
+  "claude/claude-opus-5|generality": {
+   "ci": [
+    0.8713,
+    1.0
+   ],
+   "k": 26,
+   "n": 26,
+   "p": 1.0,
+   "small": false
+  },
+  "claude/claude-opus-5|naming": {
+   "ci": [
+    0.7415,
+    0.9768
+   ],
+   "k": 22,
+   "n": 24,
+   "p": 0.9167,
+   "small": false
+  },
+  "claude/claude-opus-5|placement": {
+   "ci": [
+    0.5481,
+    0.9295
+   ],
+   "k": 12,
+   "n": 15,
+   "p": 0.8,
+   "small": false
+  },
+  "claude/claude-opus-5|proof-quality": {
+   "ci": [
+    0.7868,
+    0.9815
+   ],
+   "k": 28,
+   "n": 30,
+   "p": 0.9333,
+   "small": false
+  },
+  "claude/claude-opus-5|reuse": {
+   "ci": [
+    0.7361,
+    0.9642
+   ],
+   "k": 26,
+   "n": 29,
+   "p": 0.8966,
+   "small": false
+  },
+  "claude/claude-opus-5|scope": {
+   "ci": [
+    0.5101,
+    1.0
+   ],
+   "k": 4,
+   "n": 4,
+   "p": 1.0,
+   "small": true
+  },
+  "codex/gpt-5.5|api-design": {
+   "ci": [
+    0.0615,
+    0.7923
+   ],
+   "k": 1,
+   "n": 3,
+   "p": 0.3333,
+   "small": true
+  },
+  "codex/gpt-5.5|documentation": {
+   "ci": [
+    0.1176,
+    0.7693
+   ],
+   "k": 2,
+   "n": 5,
+   "p": 0.4,
+   "small": true
+  },
+  "codex/gpt-5.5|generality": {
+   "ci": [
+    0.0,
+    0.6576
+   ],
+   "k": 0,
+   "n": 2,
+   "p": 0.0,
+   "small": true
+  },
+  "codex/gpt-5.5|proof-quality": {
+   "ci": [
+    0.0945,
+    0.9055
+   ],
+   "k": 1,
+   "n": 2,
+   "p": 0.5,
+   "small": true
+  },
+  "codex/gpt-5.6-sol|api-design": {
+   "ci": [
+    0.442,
+    0.5941
+   ],
+   "k": 84,
+   "n": 162,
+   "p": 0.5185,
+   "small": false
+  },
+  "codex/gpt-5.6-sol|attribution": {
+   "ci": [
+    0.3681,
+    0.7437
+   ],
+   "k": 13,
+   "n": 23,
+   "p": 0.5652,
+   "small": false
+  },
+  "codex/gpt-5.6-sol|correctness": {
+   "ci": [
+    0.2188,
+    0.6134
+   ],
+   "k": 8,
+   "n": 20,
+   "p": 0.4,
+   "small": false
+  },
+  "codex/gpt-5.6-sol|documentation": {
+   "ci": [
+    0.4296,
+    0.6155
+   ],
+   "k": 56,
+   "n": 107,
+   "p": 0.5234,
+   "small": false
+  },
+  "codex/gpt-5.6-sol|generality": {
+   "ci": [
+    0.3711,
+    0.5621
+   ],
+   "k": 47,
+   "n": 101,
+   "p": 0.4653,
+   "small": false
+  },
+  "codex/gpt-5.6-sol|naming": {
+   "ci": [
+    0.4155,
+    0.6346
+   ],
+   "k": 40,
+   "n": 76,
+   "p": 0.5263,
+   "small": false
+  },
+  "codex/gpt-5.6-sol|placement": {
+   "ci": [
+    0.3984,
+    0.6137
+   ],
+   "k": 40,
+   "n": 79,
+   "p": 0.5063,
+   "small": false
+  },
+  "codex/gpt-5.6-sol|proof-quality": {
+   "ci": [
+    0.4221,
+    0.6397
+   ],
+   "k": 41,
+   "n": 77,
+   "p": 0.5325,
+   "small": false
+  },
+  "codex/gpt-5.6-sol|reuse": {
+   "ci": [
+    0.4817,
+    0.6567
+   ],
+   "k": 68,
+   "n": 119,
+   "p": 0.5714,
+   "small": false
+  },
+  "codex/gpt-5.6-sol|scope": {
+   "ci": [
+    0.4913,
+    0.875
+   ],
+   "k": 13,
+   "n": 18,
+   "p": 0.7222,
+   "small": false
+  },
+  "codex/gpt-5.6-terra|api-design": {
+   "ci": [
+    0.7167,
+    0.9889
+   ],
+   "k": 15,
+   "n": 16,
+   "p": 0.9375,
+   "small": false
+  },
+  "codex/gpt-5.6-terra|documentation": {
+   "ci": [
+    0.7847,
+    1.0
+   ],
+   "k": 14,
+   "n": 14,
+   "p": 1.0,
+   "small": false
+  },
+  "codex/gpt-5.6-terra|generality": {
+   "ci": [
+    0.7008,
+    1.0
+   ],
+   "k": 9,
+   "n": 9,
+   "p": 1.0,
+   "small": true
+  },
+  "codex/gpt-5.6-terra|naming": {
+   "ci": [
+    0.5101,
+    1.0
+   ],
+   "k": 4,
+   "n": 4,
+   "p": 1.0,
+   "small": true
+  },
+  "codex/gpt-5.6-terra|placement": {
+   "ci": [
+    0.5655,
+    1.0
+   ],
+   "k": 5,
+   "n": 5,
+   "p": 1.0,
+   "small": true
+  },
+  "codex/gpt-5.6-terra|proof-quality": {
+   "ci": [
+    0.6461,
+    0.9851
+   ],
+   "k": 11,
+   "n": 12,
+   "p": 0.9167,
+   "small": false
+  },
+  "codex/gpt-5.6-terra|reuse": {
+   "ci": [
+    0.5101,
+    1.0
+   ],
+   "k": 4,
+   "n": 4,
+   "p": 1.0,
+   "small": true
+  },
+  "codex/gpt-5.6-terra|scope": {
+   "ci": [
+    0.0945,
+    0.9055
+   ],
+   "k": 1,
+   "n": 2,
+   "p": 0.5,
+   "small": true
+  },
+  "codex/gpt-6-astra|api-design": {
+   "ci": [
+    0.0615,
+    0.7923
+   ],
+   "k": 1,
+   "n": 3,
+   "p": 0.3333,
+   "small": true
+  },
+  "codex/gpt-6-astra|documentation": {
+   "ci": [
+    0.0,
+    0.7935
+   ],
+   "k": 0,
+   "n": 1,
+   "p": 0.0,
+   "small": true
+  },
+  "codex/gpt-6-astra|generality": {
+   "ci": [
+    0.0,
+    0.7935
+   ],
+   "k": 0,
+   "n": 1,
+   "p": 0.0,
+   "small": true
+  },
+  "codex/gpt-6-astra|naming": {
+   "ci": [
+    0.0,
+    0.7935
+   ],
+   "k": 0,
+   "n": 1,
+   "p": 0.0,
+   "small": true
+  },
+  "codex/gpt-6-astra|placement": {
+   "ci": [
+    0.0,
+    0.6576
+   ],
+   "k": 0,
+   "n": 2,
+   "p": 0.0,
+   "small": true
+  },
+  "codex/gpt-6-astra|proof-quality": {
+   "ci": [
+    0.0,
+    0.7935
+   ],
+   "k": 0,
+   "n": 1,
+   "p": 0.0,
+   "small": true
+  },
+  "codex/gpt-6-sol|api-design": {
+   "ci": [
+    0.1078,
+    0.6032
+   ],
+   "k": 3,
+   "n": 10,
+   "p": 0.3,
+   "small": false
+  },
+  "codex/gpt-6-sol|attribution": {
+   "ci": [
+    0.2065,
+    1.0
+   ],
+   "k": 1,
+   "n": 1,
+   "p": 1.0,
+   "small": true
+  },
+  "codex/gpt-6-sol|documentation": {
+   "ci": [
+    0.0,
+    0.4345
+   ],
+   "k": 0,
+   "n": 5,
+   "p": 0.0,
+   "small": true
+  },
+  "codex/gpt-6-sol|generality": {
+   "ci": [
+    0.0,
+    0.5615
+   ],
+   "k": 0,
+   "n": 3,
+   "p": 0.0,
+   "small": true
+  },
+  "codex/gpt-6-sol|naming": {
+   "ci": [
+    0.0,
+    0.4345
+   ],
+   "k": 0,
+   "n": 5,
+   "p": 0.0,
+   "small": true
+  },
+  "codex/gpt-6-sol|placement": {
+   "ci": [
+    0.0,
+    0.7935
+   ],
+   "k": 0,
+   "n": 1,
+   "p": 0.0,
+   "small": true
+  },
+  "codex/gpt-6-sol|proof-quality": {
+   "ci": [
+    0.0,
+    0.4899
+   ],
+   "k": 0,
+   "n": 4,
+   "p": 0.0,
+   "small": true
+  },
+  "codex/gpt-6-sol|reuse": {
+   "ci": [
+    0.0,
+    0.3903
+   ],
+   "k": 0,
+   "n": 6,
+   "p": 0.0,
+   "small": true
+  },
+  "codex/gpt-6.1-sol|api-design": {
+   "ci": [
+    0.4039,
+    0.6205
+   ],
+   "k": 40,
+   "n": 78,
+   "p": 0.5128,
+   "small": false
+  },
+  "codex/gpt-6.1-sol|attribution": {
+   "ci": [
+    0.2065,
+    1.0
+   ],
+   "k": 1,
+   "n": 1,
+   "p": 1.0,
+   "small": true
+  },
+  "codex/gpt-6.1-sol|correctness": {
+   "ci": [
+    0.2077,
+    0.9385
+   ],
+   "k": 2,
+   "n": 3,
+   "p": 0.6667,
+   "small": true
+  },
+  "codex/gpt-6.1-sol|documentation": {
+   "ci": [
+    0.2183,
+    0.5124
+   ],
+   "k": 13,
+   "n": 37,
+   "p": 0.3514,
+   "small": false
+  },
+  "codex/gpt-6.1-sol|generality": {
+   "ci": [
+    0.3983,
+    0.6929
+   ],
+   "k": 22,
+   "n": 40,
+   "p": 0.55,
+   "small": false
+  },
+  "codex/gpt-6.1-sol|naming": {
+   "ci": [
+    0.3421,
+    0.7418
+   ],
+   "k": 11,
+   "n": 20,
+   "p": 0.55,
+   "small": false
+  },
+  "codex/gpt-6.1-sol|placement": {
+   "ci": [
+    0.5621,
+    0.7815
+   ],
+   "k": 45,
+   "n": 66,
+   "p": 0.6818,
+   "small": false
+  },
+  "codex/gpt-6.1-sol|proof-quality": {
+   "ci": [
+    0.404,
+    0.6703
+   ],
+   "k": 27,
+   "n": 50,
+   "p": 0.54,
+   "small": false
+  },
+  "codex/gpt-6.1-sol|reuse": {
+   "ci": [
+    0.5044,
+    0.7657
+   ],
+   "k": 31,
+   "n": 48,
+   "p": 0.6458,
+   "small": false
+  },
+  "codex/gpt-6.1-sol|scope": {
+   "ci": [
+    0.0,
+    0.7935
+   ],
+   "k": 0,
+   "n": 1,
+   "p": 0.0,
+   "small": true
+  },
+  "codex/gpt-6.2-astra|api-design": {
+   "ci": [
+    0.5655,
+    1.0
+   ],
+   "k": 5,
+   "n": 5,
+   "p": 1.0,
+   "small": true
+  },
+  "codex/gpt-6.2-astra|attribution": {
+   "ci": [
+    0.3424,
+    1.0
+   ],
+   "k": 2,
+   "n": 2,
+   "p": 1.0,
+   "small": true
+  },
+  "codex/gpt-6.2-astra|documentation": {
+   "ci": [
+    0.4385,
+    1.0
+   ],
+   "k": 3,
+   "n": 3,
+   "p": 1.0,
+   "small": true
+  },
+  "codex/gpt-6.2-astra|generality": {
+   "ci": [
+    0.5655,
+    1.0
+   ],
+   "k": 5,
+   "n": 5,
+   "p": 1.0,
+   "small": true
+  },
+  "codex/gpt-6.2-astra|naming": {
+   "ci": [
+    0.3424,
+    1.0
+   ],
+   "k": 2,
+   "n": 2,
+   "p": 1.0,
+   "small": true
+  },
+  "codex/gpt-6.2-astra|placement": {
+   "ci": [
+    0.3424,
+    1.0
+   ],
+   "k": 2,
+   "n": 2,
+   "p": 1.0,
+   "small": true
+  },
+  "codex/gpt-6.2-astra|proof-quality": {
+   "ci": [
+    0.6457,
+    1.0
+   ],
+   "k": 7,
+   "n": 7,
+   "p": 1.0,
+   "small": true
+  },
+  "codex/gpt-6.2-astra|quality-pass": {
+   "ci": [
+    0.2077,
+    0.9385
+   ],
+   "k": 2,
+   "n": 3,
+   "p": 0.6667,
+   "small": true
+  },
+  "codex/gpt-6.2-astra|reuse": {
+   "ci": [
+    0.6756,
+    1.0
+   ],
+   "k": 8,
+   "n": 8,
+   "p": 1.0,
+   "small": true
+  },
+  "codex/gpt-6.2-sol|api-design": {
+   "ci": [
+    0.5655,
+    1.0
+   ],
+   "k": 5,
+   "n": 5,
+   "p": 1.0,
+   "small": true
+  },
+  "codex/gpt-6.2-sol|attribution": {
+   "ci": [
+    0.2065,
+    1.0
+   ],
+   "k": 1,
+   "n": 1,
+   "p": 1.0,
+   "small": true
+  },
+  "codex/gpt-6.2-sol|documentation": {
+   "ci": [
+    0.5101,
+    1.0
+   ],
+   "k": 4,
+   "n": 4,
+   "p": 1.0,
+   "small": true
+  },
+  "codex/gpt-6.2-sol|generality": {
+   "ci": [
+    0.5655,
+    1.0
+   ],
+   "k": 5,
+   "n": 5,
+   "p": 1.0,
+   "small": true
+  },
+  "codex/gpt-6.2-sol|naming": {
+   "ci": [
+    0.2065,
+    1.0
+   ],
+   "k": 1,
+   "n": 1,
+   "p": 1.0,
+   "small": true
+  },
+  "codex/gpt-6.2-sol|placement": {
+   "ci": [
+    0.5101,
+    1.0
+   ],
+   "k": 4,
+   "n": 4,
+   "p": 1.0,
+   "small": true
+  },
+  "codex/gpt-6.2-sol|proof-quality": {
+   "ci": [
+    0.6756,
+    1.0
+   ],
+   "k": 8,
+   "n": 8,
+   "p": 1.0,
+   "small": true
+  },
+  "codex/gpt-6.2-sol|quality-pass": {
+   "ci": [
+    0.3424,
+    1.0
+   ],
+   "k": 2,
+   "n": 2,
+   "p": 1.0,
+   "small": true
+  },
+  "codex/gpt-6.2-sol|reuse": {
+   "ci": [
+    0.6097,
+    1.0
+   ],
+   "k": 6,
+   "n": 6,
+   "p": 1.0,
+   "small": true
+  },
+  "pi-codex/gpt-6.1-sol|api-design": {
+   "ci": [
+    0.4735,
+    0.6696
+   ],
+   "k": 54,
+   "n": 94,
+   "p": 0.5745,
+   "small": false
+  },
+  "pi-codex/gpt-6.1-sol|attribution": {
+   "ci": [
+    0.1876,
+    0.8124
+   ],
+   "k": 3,
+   "n": 6,
+   "p": 0.5,
+   "small": true
+  },
+  "pi-codex/gpt-6.1-sol|correctness": {
+   "ci": [
+    0.15,
+    0.85
+   ],
+   "k": 2,
+   "n": 4,
+   "p": 0.5,
+   "small": true
+  },
+  "pi-codex/gpt-6.1-sol|documentation": {
+   "ci": [
+    0.4091,
+    0.7133
+   ],
+   "k": 21,
+   "n": 37,
+   "p": 0.5676,
+   "small": false
+  },
+  "pi-codex/gpt-6.1-sol|generality": {
+   "ci": [
+    0.461,
+    0.7594
+   ],
+   "k": 23,
+   "n": 37,
+   "p": 0.6216,
+   "small": false
+  },
+  "pi-codex/gpt-6.1-sol|naming": {
+   "ci": [
+    0.4237,
+    0.8732
+   ],
+   "k": 9,
+   "n": 13,
+   "p": 0.6923,
+   "small": false
+  },
+  "pi-codex/gpt-6.1-sol|placement": {
+   "ci": [
+    0.4746,
+    0.6746
+   ],
+   "k": 52,
+   "n": 90,
+   "p": 0.5778,
+   "small": false
+  },
+  "pi-codex/gpt-6.1-sol|proof-quality": {
+   "ci": [
+    0.5893,
+    0.8625
+   ],
+   "k": 27,
+   "n": 36,
+   "p": 0.75,
+   "small": false
+  },
+  "pi-codex/gpt-6.1-sol|reuse": {
+   "ci": [
+    0.506,
+    0.7194
+   ],
+   "k": 47,
+   "n": 76,
+   "p": 0.6184,
+   "small": false
+  },
+  "pi-codex/gpt-6.1-sol|scope": {
+   "ci": [
+    0.0945,
+    0.9055
+   ],
+   "k": 1,
+   "n": 2,
+   "p": 0.5,
+   "small": true
+  },
+  "pi-codex/gpt-6.2-sol|api-design": {
+   "ci": [
+    0.732,
+    0.9758
+   ],
+   "k": 21,
+   "n": 23,
+   "p": 0.913,
+   "small": false
+  },
+  "pi-codex/gpt-6.2-sol|attribution": {
+   "ci": [
+    0.0456,
+    0.6994
+   ],
+   "k": 1,
+   "n": 4,
+   "p": 0.25,
+   "small": true
+  },
+  "pi-codex/gpt-6.2-sol|correctness": {
+   "ci": [
+    0.0945,
+    0.9055
+   ],
+   "k": 1,
+   "n": 2,
+   "p": 0.5,
+   "small": true
+  },
+  "pi-codex/gpt-6.2-sol|documentation": {
+   "ci": [
+    0.6226,
+    0.9838
+   ],
+   "k": 10,
+   "n": 11,
+   "p": 0.9091,
+   "small": false
+  },
+  "pi-codex/gpt-6.2-sol|generality": {
+   "ci": [
+    0.6078,
+    0.9416
+   ],
+   "k": 15,
+   "n": 18,
+   "p": 0.8333,
+   "small": false
+  },
+  "pi-codex/gpt-6.2-sol|naming": {
+   "ci": [
+    0.3589,
+    0.9178
+   ],
+   "k": 5,
+   "n": 7,
+   "p": 0.7143,
+   "small": true
+  },
+  "pi-codex/gpt-6.2-sol|placement": {
+   "ci": [
+    0.7167,
+    0.9889
+   ],
+   "k": 15,
+   "n": 16,
+   "p": 0.9375,
+   "small": false
+  },
+  "pi-codex/gpt-6.2-sol|proof-quality": {
+   "ci": [
+    0.7976,
+    0.9926
+   ],
+   "k": 23,
+   "n": 24,
+   "p": 0.9583,
+   "small": false
+  },
+  "pi-codex/gpt-6.2-sol|quality-pass": {
+   "ci": [
+    0.3,
+    0.9032
+   ],
+   "k": 4,
+   "n": 6,
+   "p": 0.6667,
+   "small": true
+  },
+  "pi-codex/gpt-6.2-sol|reuse": {
+   "ci": [
+    0.883,
+    1.0
+   ],
+   "k": 29,
+   "n": 29,
+   "p": 1.0,
+   "small": false
+  }
+ },
+ "ask_by_month_model": {
+  "2026-07|claude/claude-opus-4-8": {
+   "ci": [
+    0.0,
+    0.6576
+   ],
+   "k": 0,
+   "n": 2,
+   "p": 0.0,
+   "small": true
+  },
+  "2026-07|codex/gpt-5.5": {
+   "ci": [
+    0.1381,
+    0.6094
+   ],
+   "k": 4,
+   "n": 12,
+   "p": 0.3333,
+   "small": false
+  },
+  "2026-07|codex/gpt-5.6-sol": {
+   "ci": [
+    0.09,
+    0.4522
+   ],
+   "k": 4,
+   "n": 18,
+   "p": 0.2222,
+   "small": false
+  },
+  "2026-08|agy/gemini-3.6-flash-high": {
+   "ci": [
+    0.0615,
+    0.7923
+   ],
+   "k": 1,
+   "n": 3,
+   "p": 0.3333,
+   "small": true
+  },
+  "2026-08|agy/gemini-3.7-flash-high": {
+   "ci": [
+    0.0362,
+    0.6245
+   ],
+   "k": 1,
+   "n": 5,
+   "p": 0.2,
+   "small": true
+  },
+  "2026-08|claude/claude-opus-4-8": {
+   "ci": [
+    0.2065,
+    1.0
+   ],
+   "k": 1,
+   "n": 1,
+   "p": 1.0,
+   "small": true
+  },
+  "2026-08|claude/claude-opus-5": {
+   "ci": [
+    0.8687,
+    0.9549
+   ],
+   "k": 142,
+   "n": 154,
+   "p": 0.9221,
+   "small": false
+  },
+  "2026-08|codex/gpt-5.6-sol": {
+   "ci": [
+    0.4252,
+    0.5327
+   ],
+   "k": 157,
+   "n": 328,
+   "p": 0.4787,
+   "small": false
+  },
+  "2026-09|agy/gemini-3.8-flash-high": {
+   "ci": [
+    0.2065,
+    1.0
+   ],
+   "k": 1,
+   "n": 1,
+   "p": 1.0,
+   "small": true
+  },
+  "2026-09|claude/claude-fable-5-1": {
+   "ci": [
+    0.4237,
+    0.8732
+   ],
+   "k": 9,
+   "n": 13,
+   "p": 0.6923,
+   "small": false
+  },
+  "2026-09|claude/claude-opus-5": {
+   "ci": [
+    0.7536,
+    0.9906
+   ],
+   "k": 18,
+   "n": 19,
+   "p": 0.9474,
+   "small": false
+  },
+  "2026-09|codex/gpt-5.6-sol": {
+   "ci": [
+    0.5511,
+    0.6626
+   ],
+   "k": 177,
+   "n": 291,
+   "p": 0.6082,
+   "small": false
+  },
+  "2026-09|codex/gpt-6-astra": {
+   "ci": [
+    0.0199,
+    0.435
+   ],
+   "k": 1,
+   "n": 9,
+   "p": 0.1111,
+   "small": true
+  },
+  "2026-09|codex/gpt-6-sol": {
+   "ci": [
+    0.0454,
+    0.2595
+   ],
+   "k": 4,
+   "n": 35,
+   "p": 0.1143,
+   "small": false
+  },
+  "2026-09|codex/gpt-6.1-sol": {
+   "ci": [
+    0.0,
+    0.5615
+   ],
+   "k": 0,
+   "n": 3,
+   "p": 0.0,
+   "small": true
+  },
+  "2026-10|claude/claude-opus-5": {
+   "ci": [
+    0.8794,
+    1.0
+   ],
+   "k": 28,
+   "n": 28,
+   "p": 1.0,
+   "small": false
+  },
+  "2026-10|claude/claude-opus-5-5": {
+   "ci": [
+    0.6369,
+    0.8424
+   ],
+   "k": 49,
+   "n": 65,
+   "p": 0.7538,
+   "small": false
+  },
+  "2026-10|codex/gpt-5.6-sol": {
+   "ci": [
+    0.4163,
+    0.577
+   ],
+   "k": 72,
+   "n": 145,
+   "p": 0.4966,
+   "small": false
+  },
+  "2026-10|codex/gpt-5.6-terra": {
+   "ci": [
+    0.9124,
+    1.0
+   ],
+   "k": 40,
+   "n": 40,
+   "p": 1.0,
+   "small": false
+  },
+  "2026-10|codex/gpt-6.1-sol": {
+   "ci": [
+    0.321,
+    0.4693
+   ],
+   "k": 64,
+   "n": 163,
+   "p": 0.3926,
+   "small": false
+  },
+  "2026-10|pi-codex/gpt-6.1-sol": {
+   "ci": [
+    0.3783,
+    0.6079
+   ],
+   "k": 34,
+   "n": 69,
+   "p": 0.4928,
+   "small": false
+  },
+  "2026-11|antigravity/Gemini 4 Carbon": {
+   "ci": [
+    0.9368,
+    0.9742
+   ],
+   "k": 426,
+   "n": 444,
+   "p": 0.9595,
+   "small": false
+  },
+  "2026-11|antigravity/Gemini 4 Hydrogen": {
+   "ci": [
+    0.7412,
+    1.0
+   ],
+   "k": 11,
+   "n": 11,
+   "p": 1.0,
+   "small": false
+  },
+  "2026-11|claude/claude-opus-5-5": {
+   "ci": [
+    0.8636,
+    0.9369
+   ],
+   "k": 223,
+   "n": 246,
+   "p": 0.9065,
+   "small": false
+  },
+  "2026-11|codex/gpt-5.6-terra": {
+   "ci": [
+    0.7102,
+    0.96
+   ],
+   "k": 23,
+   "n": 26,
+   "p": 0.8846,
+   "small": false
+  },
+  "2026-11|codex/gpt-6.1-sol": {
+   "ci": [
+    0.649,
+    0.78
+   ],
+   "k": 128,
+   "n": 178,
+   "p": 0.7191,
+   "small": false
+  },
+  "2026-11|codex/gpt-6.2-astra": {
+   "ci": [
+    0.8618,
+    0.9952
+   ],
+   "k": 36,
+   "n": 37,
+   "p": 0.973,
+   "small": false
+  },
+  "2026-11|codex/gpt-6.2-sol": {
+   "ci": [
+    0.9036,
+    1.0
+   ],
+   "k": 36,
+   "n": 36,
+   "p": 1.0,
+   "small": false
+  },
+  "2026-11|pi-codex/gpt-6.1-sol": {
+   "ci": [
+    0.5752,
+    0.6795
+   ],
+   "k": 205,
+   "n": 326,
+   "p": 0.6288,
+   "small": false
+  },
+  "2026-11|pi-codex/gpt-6.2-sol": {
+   "ci": [
+    0.8224,
+    0.9284
+   ],
+   "k": 124,
+   "n": 140,
+   "p": 0.8857,
+   "small": false
+  }
+ },
+ "authors": {
+  "TauCetiProject/TauCeti": {
+   "distinct": 114,
+   "top10_share": {
+    "ci": [
+     0.8288,
+     0.837
+    ],
+    "k": 26293,
+    "n": 31567,
+    "p": 0.8329,
+    "small": false
+   },
+   "top5": [
+    [
+     "user_58b17280ec",
+     6221
+    ],
+    [
+     "user_a0f7bf9a3c",
+     4793
+    ],
+    [
+     "user_cef26db768",
+     3697
+    ],
+    [
+     "user_8edb9de945",
+     3675
+    ],
+    [
+     "user_60b35188ba",
+     3532
+    ]
+   ]
+  },
+  "google-deepmind/formal-conjectures": {
+   "distinct": 493,
+   "top10_share": {
+    "ci": [
+     0.5153,
+     0.5417
+    ],
+    "k": 2898,
+    "n": 5483,
+    "p": 0.5285,
+    "small": false
+   },
+   "top5": [
+    [
+     "user_5990c8cfc5",
+     973
+    ],
+    [
+     "user_fc72428693",
+     432
+    ],
+    [
+     "user_969b05b628",
+     332
+    ],
+    [
+     "user_ef1231c4bc",
+     210
+    ],
+    [
+     "user_c2b56703aa",
+     202
+    ]
+   ]
+  },
+  "leanprover-community/mathlib4": {
+   "distinct": 938,
+   "top10_share": {
+    "ci": [
+     0.3044,
+     0.3173
+    ],
+    "k": 6141,
+    "n": 19758,
+    "p": 0.3108,
+    "small": false
+   },
+   "top5": [
+    [
+     "user_c68074a8df",
+     771
+    ],
+    [
+     "user_94e2602180",
+     763
+    ],
+    [
+     "user_166bc2bcb8",
+     742
+    ],
+    [
+     "user_cef26db768",
+     655
+    ],
+    [
+     "user_a1b340a2dd",
+     638
+    ]
+   ]
+  }
+ },
+ "by_month": {
+  "TauCetiProject/TauCeti": {
+   "2026-06": {
+    "declared_share": {
+     "ci": [
+      0.9336,
+      0.969
+     ],
+     "k": 524,
+     "n": 549,
+     "p": 0.9545,
+     "small": false
+    },
+    "merge_declared": {
+     "ci": [
+      0.8222,
+      0.8825
+     ],
+     "k": 448,
+     "n": 524,
+     "p": 0.855,
+     "small": false
+    },
+    "merge_undeclared": {
+     "ci": [
+      0.335,
+      0.6997
+     ],
+     "k": 13,
+     "n": 25,
+     "p": 0.52,
+     "small": false
+    },
+    "open": 0,
+    "prs": 549
+   },
+   "2026-07": {
+    "declared_share": {
+     "ci": [
+      0.9003,
+      0.9343
+     ],
+     "k": 918,
+     "n": 999,
+     "p": 0.9189,
+     "small": false
+    },
+    "merge_declared": {
+     "ci": [
+      0.9289,
+      0.9584
+     ],
+     "k": 868,
+     "n": 918,
+     "p": 0.9455,
+     "small": false
+    },
+    "merge_undeclared": {
+     "ci": [
+      0.7587,
+      0.9132
+     ],
+     "k": 69,
+     "n": 81,
+     "p": 0.8519,
+     "small": false
+    },
+    "open": 0,
+    "prs": 999
+   },
+   "2026-08": {
+    "declared_share": {
+     "ci": [
+      0.8067,
+      0.8317
+     ],
+     "k": 2975,
+     "n": 3630,
+     "p": 0.8196,
+     "small": false
+    },
+    "merge_declared": {
+     "ci": [
+      0.9307,
+      0.9478
+     ],
+     "k": 2796,
+     "n": 2975,
+     "p": 0.9398,
+     "small": false
+    },
+    "merge_undeclared": {
+     "ci": [
+      0.8454,
+      0.8964
+     ],
+     "k": 571,
+     "n": 654,
+     "p": 0.8731,
+     "small": false
+    },
+    "open": 1,
+    "prs": 3630
+   },
+   "2026-09": {
+    "declared_share": {
+     "ci": [
+      0.8785,
+      0.8966
+     ],
+     "k": 4165,
+     "n": 4691,
+     "p": 0.8879,
+     "small": false
+    },
+    "merge_declared": {
+     "ci": [
+      0.9492,
+      0.9617
+     ],
+     "k": 3981,
+     "n": 4165,
+     "p": 0.9558,
+     "small": false
+    },
+    "merge_undeclared": {
+     "ci": [
+      0.8703,
+      0.922
+     ],
+     "k": 472,
+     "n": 525,
+     "p": 0.899,
+     "small": false
+    },
+    "open": 1,
+    "prs": 4691
+   },
+   "2026-10": {
+    "declared_share": {
+     "ci": [
+      0.6928,
+      0.71
+     ],
+     "k": 7596,
+     "n": 10829,
+     "p": 0.7014,
+     "small": false
+    },
+    "merge_declared": {
+     "ci": [
+      0.9454,
+      0.9552
+     ],
+     "k": 7207,
+     "n": 7582,
+     "p": 0.9505,
+     "small": false
+    },
+    "merge_undeclared": {
+     "ci": [
+      0.9437,
+      0.9586
+     ],
+     "k": 3073,
+     "n": 3229,
+     "p": 0.9517,
+     "small": false
+    },
+    "open": 18,
+    "prs": 10829
+   },
+   "2026-11": {
+    "declared_share": {
+     "ci": [
+      0.6994,
+      0.7165
+     ],
+     "k": 7695,
+     "n": 10869,
+     "p": 0.708,
+     "small": false
+    },
+    "merge_declared": {
+     "ci": [
+      0.8721,
+      0.8874
+     ],
+     "k": 6108,
+     "n": 6941,
+     "p": 0.88,
+     "small": false
+    },
+    "merge_undeclared": {
+     "ci": [
+      0.9443,
+      0.9597
+     ],
+     "k": 2773,
+     "n": 2911,
+     "p": 0.9526,
+     "small": false
+    },
+    "open": 1017,
+    "prs": 10869
+   }
+  },
+  "google-deepmind/formal-conjectures": {
+   "2025-05": {
+    "declared_share": {
+     "ci": [
+      0.006,
+      0.0766
+     ],
+     "k": 2,
+     "n": 91,
+     "p": 0.022,
+     "small": false
+    },
+    "merge_declared": {
+     "ci": [
+      0.3424,
+      1.0
+     ],
+     "k": 2,
+     "n": 2,
+     "p": 1.0,
+     "small": true
+    },
+    "merge_undeclared": {
+     "ci": [
+      0.8464,
+      0.9614
+     ],
+     "k": 82,
+     "n": 89,
+     "p": 0.9213,
+     "small": false
+    },
+    "open": 0,
+    "prs": 91
+   },
+   "2025-06": {
+    "declared_share": {
+     "ci": [
+      0.0267,
+      0.1365
+     ],
+     "k": 5,
+     "n": 81,
+     "p": 0.0617,
+     "small": false
+    },
+    "merge_declared": {
+     "ci": [
+      0.3755,
+      0.9638
+     ],
+     "k": 4,
+     "n": 5,
+     "p": 0.8,
+     "small": true
+    },
+    "merge_undeclared": {
+     "ci": [
+      0.8903,
+      0.9865
+     ],
+     "k": 73,
+     "n": 76,
+     "p": 0.9605,
+     "small": false
+    },
+    "open": 0,
+    "prs": 81
+   },
+   "2025-07": {
+    "declared_share": {
+     "ci": [
+      0.0212,
+      0.1309
+     ],
+     "k": 4,
+     "n": 74,
+     "p": 0.0541,
+     "small": false
+    },
+    "merge_declared": {
+     "ci": [
+      0.5101,
+      1.0
+     ],
+     "k": 4,
+     "n": 4,
+     "p": 1.0,
+     "small": true
+    },
+    "merge_undeclared": {
+     "ci": [
+      0.8798,
+      0.9851
+     ],
+     "k": 66,
+     "n": 69,
+     "p": 0.9565,
+     "small": false
+    },
+    "open": 1,
+    "prs": 74
+   },
+   "2025-08": {
+    "declared_share": {
+     "ci": [
+      0.0,
+      0.0363
+     ],
+     "k": 0,
+     "n": 102,
+     "p": 0.0,
+     "small": false
+    },
+    "merge_declared": {
+     "ci": null,
+     "k": 0,
+     "n": 0,
+     "p": null,
+     "small": true
+    },
+    "merge_undeclared": {
+     "ci": [
+      0.9171,
+      0.9899
+     ],
+     "k": 99,
+     "n": 102,
+     "p": 0.9706,
+     "small": false
+    },
+    "open": 0,
+    "prs": 102
+   },
+   "2025-09": {
+    "declared_share": {
+     "ci": [
+      0.0,
+      0.0756
+     ],
+     "k": 0,
+     "n": 47,
+     "p": 0.0,
+     "small": false
+    },
+    "merge_declared": {
+     "ci": null,
+     "k": 0,
+     "n": 0,
+     "p": null,
+     "small": true
+    },
+    "merge_undeclared": {
+     "ci": [
+      0.7741,
+      0.9537
+     ],
+     "k": 42,
+     "n": 47,
+     "p": 0.8936,
+     "small": false
+    },
+    "open": 0,
+    "prs": 47
+   },
+   "2025-10": {
+    "declared_share": {
+     "ci": [
+      0.0032,
+      0.0945
+     ],
+     "k": 1,
+     "n": 56,
+     "p": 0.0179,
+     "small": false
+    },
+    "merge_declared": {
+     "ci": [
+      0.0,
+      0.7935
+     ],
+     "k": 0,
+     "n": 1,
+     "p": 0.0,
+     "small": true
+    },
+    "merge_undeclared": {
+     "ci": [
+      0.8768,
+      0.99
+     ],
+     "k": 53,
+     "n": 55,
+     "p": 0.9636,
+     "small": false
+    },
+    "open": 0,
+    "prs": 56
+   },
+   "2025-11": {
+    "declared_share": {
+     "ci": [
+      0.005,
+      0.0633
+     ],
+     "k": 2,
+     "n": 111,
+     "p": 0.018,
+     "small": false
+    },
+    "merge_declared": {
+     "ci": [
+      0.3424,
+      1.0
+     ],
+     "k": 2,
+     "n": 2,
+     "p": 1.0,
+     "small": true
+    },
+    "merge_undeclared": {
+     "ci": [
+      0.8841,
+      0.9743
+     ],
+     "k": 102,
+     "n": 108,
+     "p": 0.9444,
+     "small": false
+    },
+    "open": 1,
+    "prs": 111
+   },
+   "2025-12": {
+    "declared_share": {
+     "ci": [
+      0.0015,
+      0.0476
+     ],
+     "k": 1,
+     "n": 115,
+     "p": 0.0087,
+     "small": false
+    },
+    "merge_declared": {
+     "ci": [
+      0.2065,
+      1.0
+     ],
+     "k": 1,
+     "n": 1,
+     "p": 1.0,
+     "small": true
+    },
+    "merge_undeclared": {
+     "ci": [
+      0.7131,
+      0.8604
+     ],
+     "k": 90,
+     "n": 113,
+     "p": 0.7965,
+     "small": false
+    },
+    "open": 1,
+    "prs": 115
+   },
+   "2026-01": {
+    "declared_share": {
+     "ci": [
+      0.0339,
+      0.0869
+     ],
+     "k": 16,
+     "n": 293,
+     "p": 0.0546,
+     "small": false
+    },
+    "merge_declared": {
+     "ci": [
+      0.505,
+      0.8982
+     ],
+     "k": 12,
+     "n": 16,
+     "p": 0.75,
+     "small": false
+    },
+    "merge_undeclared": {
+     "ci": [
+      0.7264,
+      0.8239
+     ],
+     "k": 215,
+     "n": 276,
+     "p": 0.779,
+     "small": false
+    },
+    "open": 1,
+    "prs": 293
+   },
+   "2026-02": {
+    "declared_share": {
+     "ci": [
+      0.1454,
+      0.2687
+     ],
+     "k": 32,
+     "n": 160,
+     "p": 0.2,
+     "small": false
+    },
+    "merge_declared": {
+     "ci": [
+      0.6644,
+      0.9266
+     ],
+     "k": 25,
+     "n": 30,
+     "p": 0.8333,
+     "small": false
+    },
+    "merge_undeclared": {
+     "ci": [
+      0.8409,
+      0.9447
+     ],
+     "k": 114,
+     "n": 126,
+     "p": 0.9048,
+     "small": false
+    },
+    "open": 4,
+    "prs": 160
+   },
+   "2026-03": {
+    "declared_share": {
+     "ci": [
+      0.8494,
+      0.8883
+     ],
+     "k": 998,
+     "n": 1147,
+     "p": 0.8701,
+     "small": false
+    },
+    "merge_declared": {
+     "ci": [
+      0.0204,
+      0.0416
+     ],
+     "k": 29,
+     "n": 994,
+     "p": 0.0292,
+     "small": false
+    },
+    "merge_undeclared": {
+     "ci": [
+      0.7218,
+      0.8521
+     ],
+     "k": 116,
+     "n": 146,
+     "p": 0.7945,
+     "small": false
+    },
+    "open": 7,
+    "prs": 1147
+   },
+   "2026-04": {
+    "declared_share": {
+     "ci": [
+      0.1883,
+      0.317
+     ],
+     "k": 42,
+     "n": 170,
+     "p": 0.2471,
+     "small": false
+    },
+    "merge_declared": {
+     "ci": [
+      0.7529,
+      0.9571
+     ],
+     "k": 33,
+     "n": 37,
+     "p": 0.8919,
+     "small": false
+    },
+    "merge_undeclared": {
+     "ci": [
+      0.8055,
+      0.9234
+     ],
+     "k": 106,
+     "n": 121,
+     "p": 0.876,
+     "small": false
+    },
+    "open": 12,
+    "prs": 170
+   },
+   "2026-05": {
+    "declared_share": {
+     "ci": [
+      0.0794,
+      0.1726
+     ],
+     "k": 22,
+     "n": 186,
+     "p": 0.1183,
+     "small": false
+    },
+    "merge_declared": {
+     "ci": [
+      0.7218,
+      0.9747
+     ],
+     "k": 20,
+     "n": 22,
+     "p": 0.9091,
+     "small": false
+    },
+    "merge_undeclared": {
+     "ci": [
+      0.7747,
+      0.8927
+     ],
+     "k": 123,
+     "n": 146,
+     "p": 0.8425,
+     "small": false
+    },
+    "open": 18,
+    "prs": 186
+   },
+   "2026-06": {
+    "declared_share": {
+     "ci": [
+      0.2578,
+      0.3971
+     ],
+     "k": 55,
+     "n": 170,
+     "p": 0.3235,
+     "small": false
+    },
+    "merge_declared": {
+     "ci": [
+      0.7824,
+      0.9556
+     ],
+     "k": 44,
+     "n": 49,
+     "p": 0.898,
+     "small": false
+    },
+    "merge_undeclared": {
+     "ci": [
+      0.8304,
+      0.9464
+     ],
+     "k": 93,
+     "n": 103,
+     "p": 0.9029,
+     "small": false
+    },
+    "open": 18,
+    "prs": 170
+   },
+   "2026-07": {
+    "declared_share": {
+     "ci": [
+      0.3152,
+      0.4389
+     ],
+     "k": 87,
+     "n": 232,
+     "p": 0.375,
+     "small": false
+    },
+    "merge_declared": {
+     "ci": [
+      0.6878,
+      0.8751
+     ],
+     "k": 55,
+     "n": 69,
+     "p": 0.7971,
+     "small": false
+    },
+    "merge_undeclared": {
+     "ci": [
+      0.6136,
+      0.7703
+     ],
+     "k": 90,
+     "n": 129,
+     "p": 0.6977,
+     "small": false
+    },
+    "open": 34,
+    "prs": 232
+   },
+   "2026-08": {
+    "declared_share": {
+     "ci": [
+      0.3296,
+      0.4327
+     ],
+     "k": 128,
+     "n": 337,
+     "p": 0.3798,
+     "small": false
+    },
+    "merge_declared": {
+     "ci": [
+      0.7778,
+      0.9064
+     ],
+     "k": 99,
+     "n": 116,
+     "p": 0.8534,
+     "small": false
+    },
+    "merge_undeclared": {
+     "ci": [
+      0.8344,
+      0.9254
+     ],
+     "k": 166,
+     "n": 187,
+     "p": 0.8877,
+     "small": false
+    },
+    "open": 34,
+    "prs": 337
+   },
+   "2026-09": {
+    "declared_share": {
+     "ci": [
+      0.3981,
+      0.4588
+     ],
+     "k": 435,
+     "n": 1016,
+     "p": 0.4281,
+     "small": false
+    },
+    "merge_declared": {
+     "ci": [
+      0.8502,
+      0.9202
+     ],
+     "k": 275,
+     "n": 309,
+     "p": 0.89,
+     "small": false
+    },
+    "merge_undeclared": {
+     "ci": [
+      0.6407,
+      0.7215
+     ],
+     "k": 346,
+     "n": 507,
+     "p": 0.6824,
+     "small": false
+    },
+    "open": 200,
+    "prs": 1016
+   },
+   "2026-10": {
+    "declared_share": {
+     "ci": [
+      0.5098,
+      0.5838
+     ],
+     "k": 378,
+     "n": 691,
+     "p": 0.547,
+     "small": false
+    },
+    "merge_declared": {
+     "ci": [
+      0.9282,
+      0.9782
+     ],
+     "k": 241,
+     "n": 251,
+     "p": 0.9602,
+     "small": false
+    },
+    "merge_undeclared": {
+     "ci": [
+      0.817,
+      0.9186
+     ],
+     "k": 142,
+     "n": 162,
+     "p": 0.8765,
+     "small": false
+    },
+    "open": 278,
+    "prs": 691
+   },
+   "2026-11": {
+    "declared_share": {
+     "ci": [
+      0.5455,
+      0.6408
+     ],
+     "k": 240,
+     "n": 404,
+     "p": 0.5941,
+     "small": false
+    },
+    "merge_declared": {
+     "ci": [
+      0.7257,
+      0.8958
+     ],
+     "k": 62,
+     "n": 75,
+     "p": 0.8267,
+     "small": false
+    },
+    "merge_undeclared": {
+     "ci": [
+      0.5793,
+      0.8584
+     ],
+     "k": 26,
+     "n": 35,
+     "p": 0.7429,
+     "small": false
+    },
+    "open": 294,
+    "prs": 404
+   }
+  },
+  "leanprover-community/mathlib4": {
+   "2025-06": {
+    "declared_share": {
+     "ci": [
+      0.0024,
+      0.0156
+     ],
+     "k": 4,
+     "n": 655,
+     "p": 0.0061,
+     "small": false
+    },
+    "merge_declared": {
+     "ci": [
+      0.15,
+      0.85
+     ],
+     "k": 2,
+     "n": 4,
+     "p": 0.5,
+     "small": true
+    },
+    "merge_undeclared": {
+     "ci": [
+      0.7965,
+      0.8577
+     ],
+     "k": 481,
+     "n": 580,
+     "p": 0.8293,
+     "small": false
+    },
+    "open": 71,
+    "prs": 655
+   },
+   "2025-07": {
+    "declared_share": {
+     "ci": [
+      0.0063,
+      0.0183
+     ],
+     "k": 13,
+     "n": 1212,
+     "p": 0.0107,
+     "small": false
+    },
+    "merge_declared": {
+     "ci": [
+      0.5776,
+      0.9567
+     ],
+     "k": 11,
+     "n": 13,
+     "p": 0.8462,
+     "small": false
+    },
+    "merge_undeclared": {
+     "ci": [
+      0.8483,
+      0.8879
+     ],
+     "k": 965,
+     "n": 1110,
+     "p": 0.8694,
+     "small": false
+    },
+    "open": 89,
+    "prs": 1212
+   },
+   "2025-08": {
+    "declared_share": {
+     "ci": [
+      0.002,
+      0.0096
+     ],
+     "k": 6,
+     "n": 1363,
+     "p": 0.0044,
+     "small": false
+    },
+    "merge_declared": {
+     "ci": [
+      0.3755,
+      0.9638
+     ],
+     "k": 4,
+     "n": 5,
+     "p": 0.8,
+     "small": true
+    },
+    "merge_undeclared": {
+     "ci": [
+      0.8611,
+      0.8967
+     ],
+     "k": 1130,
+     "n": 1284,
+     "p": 0.8801,
+     "small": false
+    },
+    "open": 74,
+    "prs": 1363
+   },
+   "2025-09": {
+    "declared_share": {
+     "ci": [
+      0.0185,
+      0.0406
+     ],
+     "k": 24,
+     "n": 873,
+     "p": 0.0275,
+     "small": false
+    },
+    "merge_declared": {
+     "ci": [
+      0.3237,
+      0.7166
+     ],
+     "k": 11,
+     "n": 21,
+     "p": 0.5238,
+     "small": false
+    },
+    "merge_undeclared": {
+     "ci": [
+      0.8384,
+      0.8859
+     ],
+     "k": 692,
+     "n": 801,
+     "p": 0.8639,
+     "small": false
+    },
+    "open": 51,
+    "prs": 873
+   },
+   "2025-10": {
+    "declared_share": {
+     "ci": [
+      0.0191,
+      0.0395
+     ],
+     "k": 28,
+     "n": 1018,
+     "p": 0.0275,
+     "small": false
+    },
+    "merge_declared": {
+     "ci": [
+      0.3263,
+      0.6737
+     ],
+     "k": 14,
+     "n": 28,
+     "p": 0.5,
+     "small": false
+    },
+    "merge_undeclared": {
+     "ci": [
+      0.8695,
+      0.9096
+     ],
+     "k": 827,
+     "n": 928,
+     "p": 0.8912,
+     "small": false
+    },
+    "open": 62,
+    "prs": 1018
+   },
+   "2025-11": {
+    "declared_share": {
+     "ci": [
+      0.0235,
+      0.0445
+     ],
+     "k": 36,
+     "n": 1113,
+     "p": 0.0323,
+     "small": false
+    },
+    "merge_declared": {
+     "ci": [
+      0.6497,
+      0.9025
+     ],
+     "k": 29,
+     "n": 36,
+     "p": 0.8056,
+     "small": false
+    },
+    "merge_undeclared": {
+     "ci": [
+      0.8848,
+      0.9209
+     ],
+     "k": 927,
+     "n": 1025,
+     "p": 0.9044,
+     "small": false
+    },
+    "open": 52,
+    "prs": 1113
+   },
+   "2025-12": {
+    "declared_share": {
+     "ci": [
+      0.0378,
+      0.0632
+     ],
+     "k": 55,
+     "n": 1124,
+     "p": 0.0489,
+     "small": false
+    },
+    "merge_declared": {
+     "ci": [
+      0.7473,
+      0.9332
+     ],
+     "k": 45,
+     "n": 52,
+     "p": 0.8654,
+     "small": false
+    },
+    "merge_undeclared": {
+     "ci": [
+      0.8784,
+      0.9158
+     ],
+     "k": 904,
+     "n": 1006,
+     "p": 0.8986,
+     "small": false
+    },
+    "open": 66,
+    "prs": 1124
+   },
+   "2026-01": {
+    "declared_share": {
+     "ci": [
+      0.0378,
+      0.0624
+     ],
+     "k": 58,
+     "n": 1192,
+     "p": 0.0487,
+     "small": false
+    },
+    "merge_declared": {
+     "ci": [
+      0.6916,
+      0.8962
+     ],
+     "k": 44,
+     "n": 54,
+     "p": 0.8148,
+     "small": false
+    },
+    "merge_undeclared": {
+     "ci": [
+      0.8507,
+      0.8911
+     ],
+     "k": 915,
+     "n": 1049,
+     "p": 0.8723,
+     "small": false
+    },
+    "open": 89,
+    "prs": 1192
+   },
+   "2026-02": {
+    "declared_share": {
+     "ci": [
+      0.0822,
+      0.1159
+     ],
+     "k": 117,
+     "n": 1197,
+     "p": 0.0977,
+     "small": false
+    },
+    "merge_declared": {
+     "ci": [
+      0.5054,
+      0.6912
+     ],
+     "k": 62,
+     "n": 103,
+     "p": 0.6019,
+     "small": false
+    },
+    "merge_undeclared": {
+     "ci": [
+      0.857,
+      0.8974
+     ],
+     "k": 883,
+     "n": 1005,
+     "p": 0.8786,
+     "small": false
+    },
+    "open": 89,
+    "prs": 1197
+   },
+   "2026-03": {
+    "declared_share": {
+     "ci": [
+      0.0835,
+      0.1133
+     ],
+     "k": 148,
+     "n": 1520,
+     "p": 0.0974,
+     "small": false
+    },
+    "merge_declared": {
+     "ci": [
+      0.3786,
+      0.5433
+     ],
+     "k": 63,
+     "n": 137,
+     "p": 0.4599,
+     "small": false
+    },
+    "merge_undeclared": {
+     "ci": [
+      0.881,
+      0.9141
+     ],
+     "k": 1154,
+     "n": 1284,
+     "p": 0.8988,
+     "small": false
+    },
+    "open": 99,
+    "prs": 1520
+   },
+   "2026-04": {
+    "declared_share": {
+     "ci": [
+      0.1415,
+      0.1817
+     ],
+     "k": 206,
+     "n": 1283,
+     "p": 0.1606,
+     "small": false
+    },
+    "merge_declared": {
+     "ci": [
+      0.6239,
+      0.7553
+     ],
+     "k": 129,
+     "n": 186,
+     "p": 0.6935,
+     "small": false
+    },
+    "merge_undeclared": {
+     "ci": [
+      0.8658,
+      0.9057
+     ],
+     "k": 858,
+     "n": 967,
+     "p": 0.8873,
+     "small": false
+    },
+    "open": 130,
+    "prs": 1283
+   },
+   "2026-05": {
+    "declared_share": {
+     "ci": [
+      0.1733,
+      0.2173
+     ],
+     "k": 241,
+     "n": 1240,
+     "p": 0.1944,
+     "small": false
+    },
+    "merge_declared": {
+     "ci": [
+      0.5561,
+      0.6891
+     ],
+     "k": 125,
+     "n": 200,
+     "p": 0.625,
+     "small": false
+    },
+    "merge_undeclared": {
+     "ci": [
+      0.8338,
+      0.881
+     ],
+     "k": 719,
+     "n": 837,
+     "p": 0.859,
+     "small": false
+    },
+    "open": 203,
+    "prs": 1240
+   },
+   "2026-06": {
+    "declared_share": {
+     "ci": [
+      0.1274,
+      0.17
+     ],
+     "k": 157,
+     "n": 1065,
+     "p": 0.1474,
+     "small": false
+    },
+    "merge_declared": {
+     "ci": [
+      0.7044,
+      0.8437
+     ],
+     "k": 104,
+     "n": 133,
+     "p": 0.782,
+     "small": false
+    },
+    "merge_undeclared": {
+     "ci": [
+      0.8486,
+      0.8952
+     ],
+     "k": 685,
+     "n": 784,
+     "p": 0.8737,
+     "small": false
+    },
+    "open": 148,
+    "prs": 1065
+   },
+   "2026-07": {
+    "declared_share": {
+     "ci": [
+      0.2309,
+      0.2837
+     ],
+     "k": 269,
+     "n": 1049,
+     "p": 0.2564,
+     "small": false
+    },
+    "merge_declared": {
+     "ci": [
+      0.7059,
+      0.8265
+     ],
+     "k": 142,
+     "n": 184,
+     "p": 0.7717,
+     "small": false
+    },
+    "merge_undeclared": {
+     "ci": [
+      0.8593,
+      0.9099
+     ],
+     "k": 534,
+     "n": 602,
+     "p": 0.887,
+     "small": false
+    },
+    "open": 263,
+    "prs": 1049
+   },
+   "2026-08": {
+    "declared_share": {
+     "ci": [
+      0.2072,
+      0.2624
+     ],
+     "k": 211,
+     "n": 903,
+     "p": 0.2337,
+     "small": false
+    },
+    "merge_declared": {
+     "ci": [
+      0.7105,
+      0.849
+     ],
+     "k": 104,
+     "n": 132,
+     "p": 0.7879,
+     "small": false
+    },
+    "merge_undeclared": {
+     "ci": [
+      0.8523,
+      0.9053
+     ],
+     "k": 505,
+     "n": 573,
+     "p": 0.8813,
+     "small": false
+    },
+    "open": 198,
+    "prs": 903
+   },
+   "2026-09": {
+    "declared_share": {
+     "ci": [
+      0.2548,
+      0.3094
+     ],
+     "k": 292,
+     "n": 1038,
+     "p": 0.2813,
+     "small": false
+    },
+    "merge_declared": {
+     "ci": [
+      0.6048,
+      0.7396
+     ],
+     "k": 123,
+     "n": 182,
+     "p": 0.6758,
+     "small": false
+    },
+    "merge_undeclared": {
+     "ci": [
+      0.8417,
+      0.898
+     ],
+     "k": 472,
+     "n": 541,
+     "p": 0.8725,
+     "small": false
+    },
+    "open": 315,
+    "prs": 1038
+   },
+   "2026-10": {
+    "declared_share": {
+     "ci": [
+      0.2909,
+      0.3463
+     ],
+     "k": 344,
+     "n": 1082,
+     "p": 0.3179,
+     "small": false
+    },
+    "merge_declared": {
+     "ci": [
+      0.5125,
+      0.6436
+     ],
+     "k": 124,
+     "n": 214,
+     "p": 0.5794,
+     "small": false
+    },
+    "merge_undeclared": {
+     "ci": [
+      0.8374,
+      0.8961
+     ],
+     "k": 440,
+     "n": 506,
+     "p": 0.8696,
+     "small": false
+    },
+    "open": 362,
+    "prs": 1082
+   },
+   "2026-11": {
+    "declared_share": {
+     "ci": [
+      0.2313,
+      0.2908
+     ],
+     "k": 216,
+     "n": 831,
+     "p": 0.2599,
+     "small": false
+    },
+    "merge_declared": {
+     "ci": [
+      0.442,
+      0.6415
+     ],
+     "k": 50,
+     "n": 92,
+     "p": 0.5435,
+     "small": false
+    },
+    "merge_undeclared": {
+     "ci": [
+      0.8181,
+      0.8966
+     ],
+     "k": 256,
+     "n": 297,
+     "p": 0.862,
+     "small": false
+    },
+    "open": 442,
+    "prs": 831
+   }
+  }
+ },
+ "census_end": "2026-11-25T00:00:00Z",
+ "declared_share": {
+  "TauCetiProject/TauCeti": {
+   "ci": [
+    0.7515,
+    0.761
+   ],
+   "k": 23873,
+   "n": 31567,
+   "p": 0.7563,
+   "small": false
+  },
+  "google-deepmind/formal-conjectures": {
+   "ci": [
+    0.4334,
+    0.4597
+   ],
+   "k": 2448,
+   "n": 5483,
+   "p": 0.4465,
+   "small": false
+  },
+  "leanprover-community/mathlib4": {
+   "ci": [
+    0.1182,
+    0.1274
+   ],
+   "k": 2425,
+   "n": 19758,
+   "p": 0.1227,
+   "small": false
+  }
+ },
+ "evidence_where": {
+  "TauCetiProject/TauCeti": {
+   "body:generated": 113,
+   "body:mention": 1083,
+   "body:trailer": 7,
+   "commit:generated": 22,
+   "commit:mention": 51,
+   "commit:trailer": 22597
+  },
+  "google-deepmind/formal-conjectures": {
+   "body:generated": 1299,
+   "body:mention": 994,
+   "body:trailer": 17,
+   "commit:generated": 81,
+   "commit:mention": 11,
+   "commit:trailer": 46
+  },
+  "leanprover-community/mathlib4": {
+   "body:generated": 119,
+   "body:mention": 594,
+   "body:trailer": 55,
+   "commit:generated": 35,
+   "commit:mention": 12,
+   "commit:trailer": 1022,
+   "label": 588
+  }
+ },
+ "merge_by_family": {
+  "TauCetiProject/TauCeti": {
+   "_declared_any": {
+    "ci": [
+     0.9231,
+     0.9298
+    ],
+    "k": 21408,
+    "n": 23105,
+    "p": 0.9266,
+    "prs": 23873,
+    "small": false
+   },
+   "claude": {
+    "ci": [
+     0.9501,
+     0.9569
+    ],
+    "k": 14035,
+    "n": 14718,
+    "open": 77,
+    "p": 0.9536,
+    "prs": 14795,
+    "small": false
+   },
+   "codex/openai": {
+    "ci": [
+     0.9366,
+     0.9476
+    ],
+    "k": 6571,
+    "n": 6973,
+    "open": 29,
+    "p": 0.9423,
+    "prs": 7002,
+    "small": false
+   },
+   "copilot": {
+    "ci": [
+     0.6365,
+     0.8563
+    ],
+    "k": 42,
+    "n": 55,
+    "open": 3,
+    "p": 0.7636,
+    "prs": 58,
+    "small": false
+   },
+   "cursor": {
+    "ci": [
+     0.2065,
+     1.0
+    ],
+    "k": 1,
+    "n": 1,
+    "open": 1,
+    "p": 1.0,
+    "prs": 2,
+    "small": true
+   },
+   "deepseek": {
+    "ci": [
+     0.0,
+     0.7935
+    ],
+    "k": 0,
+    "n": 1,
+    "open": 1,
+    "p": 0.0,
+    "prs": 2,
+    "small": true
+   },
+   "gemini/deepmind": {
+    "ci": [
+     0.5305,
+     0.5835
+    ],
+    "k": 750,
+    "n": 1346,
+    "open": 657,
+    "p": 0.5572,
+    "prs": 2003,
+    "small": false
+   },
+   "multiple": {
+    "ci": [
+     0.3589,
+     0.9178
+    ],
+    "k": 5,
+    "n": 7,
+    "open": 0,
+    "p": 0.7143,
+    "prs": 7,
+    "small": true
+   },
+   "undeclared": {
+    "ci": [
+     0.9332,
+     0.9441
+    ],
+    "k": 6971,
+    "n": 7425,
+    "open": 269,
+    "p": 0.9389,
+    "prs": 7694,
+    "small": false
+   },
+   "unspecified-ai": {
+    "ci": [
+     0.5101,
+     1.0
+    ],
+    "k": 4,
+    "n": 4,
+    "open": 0,
+    "p": 1.0,
+    "prs": 4,
+    "small": true
+   }
+  },
+  "google-deepmind/formal-conjectures": {
+   "_declared_any": {
+    "ci": [
+     0.4361,
+     0.4799
+    ],
+    "k": 908,
+    "n": 1983,
+    "p": 0.4579,
+    "prs": 2448,
+    "small": false
+   },
+   "aristotle": {
+    "ci": [
+     0.6861,
+     0.9706
+    ],
+    "k": 17,
+    "n": 19,
+    "open": 4,
+    "p": 0.8947,
+    "prs": 23,
+    "small": false
+   },
+   "claude": {
+    "ci": [
+     0.3031,
+     0.3503
+    ],
+    "k": 493,
+    "n": 1511,
+    "open": 193,
+    "p": 0.3263,
+    "prs": 1704,
+    "small": false
+   },
+   "codex/openai": {
+    "ci": [
+     0.8571,
+     0.9262
+    ],
+    "k": 269,
+    "n": 300,
+    "open": 216,
+    "p": 0.8967,
+    "prs": 516,
+    "small": false
+   },
+   "copilot": {
+    "ci": [
+     0.0,
+     0.7935
+    ],
+    "k": 0,
+    "n": 1,
+    "open": 1,
+    "p": 0.0,
+    "prs": 2,
+    "small": true
+   },
+   "cursor": {
+    "ci": [
+     0.2065,
+     1.0
+    ],
+    "k": 1,
+    "n": 1,
+    "open": 3,
+    "p": 1.0,
+    "prs": 4,
+    "small": true
+   },
+   "gemini/deepmind": {
+    "ci": [
+     0.732,
+     0.8852
+    ],
+    "k": 78,
+    "n": 95,
+    "open": 10,
+    "p": 0.8211,
+    "prs": 105,
+    "small": false
+   },
+   "multiple": {
+    "ci": [
+     0.7742,
+     0.9471
+    ],
+    "k": 47,
+    "n": 53,
+    "open": 38,
+    "p": 0.8868,
+    "prs": 91,
+    "small": false
+   },
+   "undeclared": {
+    "ci": [
+     0.8105,
+     0.8397
+    ],
+    "k": 2144,
+    "n": 2597,
+    "open": 438,
+    "p": 0.8256,
+    "prs": 3035,
+    "small": false
+   },
+   "unspecified-ai": {
+    "ci": [
+     0.4385,
+     1.0
+    ],
+    "k": 3,
+    "n": 3,
+    "open": 0,
+    "p": 1.0,
+    "prs": 3,
+    "small": true
+   }
+  },
+  "leanprover-community/mathlib4": {
+   "_declared_any": {
+    "ci": [
+     0.6455,
+     0.6893
+    ],
+    "k": 1186,
+    "n": 1776,
+    "p": 0.6678,
+    "prs": 2425,
+    "small": false
+   },
+   "aristotle": {
+    "ci": [
+     0.59,
+     0.8343
+    ],
+    "k": 35,
+    "n": 48,
+    "open": 22,
+    "p": 0.7292,
+    "prs": 70,
+    "small": false
+   },
+   "claude": {
+    "ci": [
+     0.6771,
+     0.7322
+    ],
+    "k": 740,
+    "n": 1049,
+    "open": 380,
+    "p": 0.7054,
+    "prs": 1429,
+    "small": false
+   },
+   "codex/openai": {
+    "ci": [
+     0.5912,
+     0.7383
+    ],
+    "k": 103,
+    "n": 154,
+    "open": 73,
+    "p": 0.6688,
+    "prs": 227,
+    "small": false
+   },
+   "copilot": {
+    "ci": [
+     0.4913,
+     0.875
+    ],
+    "k": 13,
+    "n": 18,
+    "open": 4,
+    "p": 0.7222,
+    "prs": 22,
+    "small": false
+   },
+   "cursor": {
+    "ci": [
+     0.1888,
+     0.7334
+    ],
+    "k": 4,
+    "n": 9,
+    "open": 11,
+    "p": 0.4444,
+    "prs": 20,
+    "small": true
+   },
+   "deepseek": {
+    "ci": [
+     0.0,
+     0.5615
+    ],
+    "k": 0,
+    "n": 3,
+    "open": 0,
+    "p": 0.0,
+    "prs": 3,
+    "small": true
+   },
+   "gemini/deepmind": {
+    "ci": [
+     0.4237,
+     0.8732
+    ],
+    "k": 9,
+    "n": 13,
+    "open": 6,
+    "p": 0.6923,
+    "prs": 19,
+    "small": false
+   },
+   "multiple": {
+    "ci": [
+     0.4671,
+     0.8203
+    ],
+    "k": 16,
+    "n": 24,
+    "open": 17,
+    "p": 0.6667,
+    "prs": 41,
+    "small": false
+   },
+   "undeclared": {
+    "ci": [
+     0.874,
+     0.8844
+    ],
+    "k": 13347,
+    "n": 15179,
+    "open": 2154,
+    "p": 0.8793,
+    "prs": 17333,
+    "small": false
+   },
+   "unspecified-ai": {
+    "ci": [
+     0.5351,
+     0.6251
+    ],
+    "k": 266,
+    "n": 458,
+    "open": 136,
+    "p": 0.5808,
+    "prs": 594,
+    "small": false
+   }
+  }
+ },
+ "operators": {
+  "TauCetiProject/TauCeti": {
+   "top3_declared_authors": [
+    "user_60b35188ba",
+    "user_8edb9de945",
+    "user_cef26db768"
+   ],
+   "top_authors": [
+    {
+     "author": "user_58b17280ec",
+     "declared_share": {
+      "ci": [
+       0.4333,
+       0.458
+      ],
+      "k": 2772,
+      "n": 6221,
+      "p": 0.4456,
+      "small": false
+     },
+     "merge": {
+      "ci": [
+       0.9569,
+       0.9666
+      ],
+      "k": 5804,
+      "n": 6033,
+      "p": 0.962,
+      "small": false
+     },
+     "prs": 6221
+    },
+    {
+     "author": "user_a0f7bf9a3c",
+     "declared_share": {
+      "ci": [
+       0.5817,
+       0.6095
+      ],
+      "k": 2855,
+      "n": 4793,
+      "p": 0.5957,
+      "small": false
+     },
+     "merge": {
+      "ci": [
+       0.9951,
+       0.9983
+      ],
+      "k": 4775,
+      "n": 4789,
+      "p": 0.9971,
+      "small": false
+     },
+     "prs": 4793
+    },
+    {
+     "author": "user_cef26db768",
+     "declared_share": {
+      "ci": [
+       0.8466,
+       0.8691
+      ],
+      "k": 3173,
+      "n": 3697,
+      "p": 0.8583,
+      "small": false
+     },
+     "merge": {
+      "ci": [
+       0.9248,
+       0.9409
+      ],
+      "k": 3428,
+      "n": 3673,
+      "p": 0.9333,
+      "small": false
+     },
+     "prs": 3697
+    },
+    {
+     "author": "user_8edb9de945",
+     "declared_share": {
+      "ci": [
+       0.8934,
+       0.9125
+      ],
+      "k": 3320,
+      "n": 3675,
+      "p": 0.9034,
+      "small": false
+     },
+     "merge": {
+      "ci": [
+       0.9423,
+       0.9565
+      ],
+      "k": 3466,
+      "n": 3649,
+      "p": 0.9498,
+      "small": false
+     },
+     "prs": 3675
+    },
+    {
+     "author": "user_60b35188ba",
+     "declared_share": {
+      "ci": [
+       0.9984,
+       1.0
+      ],
+      "k": 3531,
+      "n": 3532,
+      "p": 0.9997,
+      "small": false
+     },
+     "merge": {
+      "ci": [
+       0.9312,
+       0.947
+      ],
+      "k": 3311,
+      "n": 3524,
+      "p": 0.9396,
+      "small": false
+     },
+     "prs": 3532
+    },
+    {
+     "author": "user_9a5f0c3d9a",
+     "declared_share": {
+      "ci": [
+       0.987,
+       0.9962
+      ],
+      "k": 1406,
+      "n": 1416,
+      "p": 0.9929,
+      "small": false
+     },
+     "merge": {
+      "ci": [
+       0.5707,
+       0.6323
+      ],
+      "k": 582,
+      "n": 967,
+      "p": 0.6019,
+      "small": false
+     },
+     "prs": 1416
+    },
+    {
+     "author": "user_aec92fd32d",
+     "declared_share": {
+      "ci": [
+       0.9959,
+       1.0
+      ],
+      "k": 930,
+      "n": 930,
+      "p": 1.0,
+      "small": false
+     },
+     "merge": {
+      "ci": [
+       0.8987,
+       0.9341
+      ],
+      "k": 852,
+      "n": 928,
+      "p": 0.9181,
+      "small": false
+     },
+     "prs": 930
+    },
+    {
+     "author": "user_aff63474a3",
+     "declared_share": {
+      "ci": [
+       0.9911,
+       0.9993
+      ],
+      "k": 810,
+      "n": 812,
+      "p": 0.9975,
+      "small": false
+     },
+     "merge": {
+      "ci": [
+       0.9728,
+       0.9906
+      ],
+      "k": 798,
+      "n": 811,
+      "p": 0.984,
+      "small": false
+     },
+     "prs": 812
+    },
+    {
+     "author": "user_fc72428693",
+     "declared_share": {
+      "ci": [
+       0.9487,
+       0.9777
+      ],
+      "k": 598,
+      "n": 619,
+      "p": 0.9661,
+      "small": false
+     },
+     "merge": {
+      "ci": [
+       0.3775,
+       0.4733
+      ],
+      "k": 172,
+      "n": 405,
+      "p": 0.4247,
+      "small": false
+     },
+     "prs": 619
+    },
+    {
+     "author": "user_22eb332881",
+     "declared_share": {
+      "ci": [
+       0.9783,
+       0.9954
+      ],
+      "k": 592,
+      "n": 598,
+      "p": 0.99,
+      "small": false
+     },
+     "merge": {
+      "ci": [
+       0.876,
+       0.9238
+      ],
+      "k": 537,
+      "n": 595,
+      "p": 0.9025,
+      "small": false
+     },
+     "prs": 598
+    }
+   ],
+   "without_top3_declared": {
+    "declared": {
+     "ci": [
+      0.9084,
+      0.9181
+     ],
+     "k": 11986,
+     "n": 13123,
+     "p": 0.9134,
+     "small": false
+    },
+    "undeclared": {
+     "ci": [
+      0.9373,
+      0.9485
+     ],
+     "k": 6188,
+     "n": 6561,
+     "p": 0.9431,
+     "small": false
+    }
+   }
+  },
+  "google-deepmind/formal-conjectures": {
+   "top3_declared_authors": [
+    "user_5990c8cfc5",
+    "user_c48cae5d6f",
+    "user_c2b56703aa"
+   ],
+   "top_authors": [
+    {
+     "author": "user_5990c8cfc5",
+     "declared_share": {
+      "ci": [
+       0.976,
+       0.9914
+      ],
+      "k": 959,
+      "n": 973,
+      "p": 0.9856,
+      "small": false
+     },
+     "merge": {
+      "ci": [
+       0.001,
+       0.009
+      ],
+      "k": 3,
+      "n": 973,
+      "p": 0.0031,
+      "small": false
+     },
+     "prs": 973
+    },
+    {
+     "author": "user_fc72428693",
+     "declared_share": {
+      "ci": [
+       0.0126,
+       0.0421
+      ],
+      "k": 10,
+      "n": 432,
+      "p": 0.0231,
+      "small": false
+     },
+     "merge": {
+      "ci": [
+       0.939,
+       0.9764
+      ],
+      "k": 404,
+      "n": 420,
+      "p": 0.9619,
+      "small": false
+     },
+     "prs": 432
+    },
+    {
+     "author": "user_969b05b628",
+     "declared_share": {
+      "ci": [
+       0.0143,
+       0.0507
+      ],
+      "k": 9,
+      "n": 332,
+      "p": 0.0271,
+      "small": false
+     },
+     "merge": {
+      "ci": [
+       0.9609,
+       0.9916
+      ],
+      "k": 324,
+      "n": 330,
+      "p": 0.9818,
+      "small": false
+     },
+     "prs": 332
+    },
+    {
+     "author": "user_ef1231c4bc",
+     "declared_share": {
+      "ci": [
+       0.0008,
+       0.0265
+      ],
+      "k": 1,
+      "n": 210,
+      "p": 0.0048,
+      "small": false
+     },
+     "merge": {
+      "ci": [
+       0.8813,
+       0.9561
+      ],
+      "k": 178,
+      "n": 192,
+      "p": 0.9271,
+      "small": false
+     },
+     "prs": 210
+    },
+    {
+     "author": "user_c2b56703aa",
+     "declared_share": {
+      "ci": [
+       0.6625,
+       0.7844
+      ],
+      "k": 147,
+      "n": 202,
+      "p": 0.7277,
+      "small": false
+     },
+     "merge": {
+      "ci": [
+       0.9612,
+       0.9988
+      ],
+      "k": 141,
+      "n": 142,
+      "p": 0.993,
+      "small": false
+     },
+     "prs": 202
+    },
+    {
+     "author": "user_c48cae5d6f",
+     "declared_share": {
+      "ci": [
+       0.9805,
+       1.0
+      ],
+      "k": 193,
+      "n": 193,
+      "p": 1.0,
+      "small": false
+     },
+     "merge": {
+      "ci": [
+       0.9678,
+       0.999
+      ],
+      "k": 171,
+      "n": 172,
+      "p": 0.9942,
+      "small": false
+     },
+     "prs": 193
+    },
+    {
+     "author": "user_c83daf71b3",
+     "declared_share": {
+      "ci": [
+       0.2105,
+       0.3356
+      ],
+      "k": 51,
+      "n": 190,
+      "p": 0.2684,
+      "small": false
+     },
+     "merge": {
+      "ci": [
+       0.5659,
+       0.7542
+      ],
+      "k": 62,
+      "n": 93,
+      "p": 0.6667,
+      "small": false
+     },
+     "prs": 190
+    },
+    {
+     "author": "user_35cdfc909e",
+     "declared_share": {
+      "ci": [
+       0.0,
+       0.0289
+      ],
+      "k": 0,
+      "n": 129,
+      "p": 0.0,
+      "small": false
+     },
+     "merge": {
+      "ci": [
+       0.0,
+       0.03
+      ],
+      "k": 0,
+      "n": 124,
+      "p": 0.0,
+      "small": false
+     },
+     "prs": 129
+    },
+    {
+     "author": "user_68f2ca3878",
+     "declared_share": {
+      "ci": [
+       0.0229,
+       0.104
+      ],
+      "k": 6,
+      "n": 121,
+      "p": 0.0496,
+      "small": false
+     },
+     "merge": {
+      "ci": [
+       0.7684,
+       0.9021
+      ],
+      "k": 94,
+      "n": 111,
+      "p": 0.8468,
+      "small": false
+     },
+     "prs": 121
+    },
+    {
+     "author": "user_57a40d6915",
+     "declared_share": {
+      "ci": [
+       0.7106,
+       0.8568
+      ],
+      "k": 92,
+      "n": 116,
+      "p": 0.7931,
+      "small": false
+     },
+     "merge": {
+      "ci": [
+       0.7874,
+       0.9356
+      ],
+      "k": 66,
+      "n": 75,
+      "p": 0.88,
+      "small": false
+     },
+     "prs": 116
+    }
+   ],
+   "without_top3_declared": {
+    "declared": {
+     "ci": [
+      0.8194,
+      0.8707
+     ],
+     "k": 641,
+     "n": 757,
+     "p": 0.8468,
+     "small": false
+    },
+    "undeclared": {
+     "ci": [
+      0.8113,
+      0.8407
+     ],
+     "k": 2096,
+     "n": 2536,
+     "p": 0.8265,
+     "small": false
+    }
+   }
+  },
+  "leanprover-community/mathlib4": {
+   "top3_declared_authors": [
+    "user_cef26db768",
+    "user_b0c311a852",
+    "user_1866cbe6e8"
+   ],
+   "top_authors": [
+    {
+     "author": "user_c68074a8df",
+     "declared_share": {
+      "ci": [
+       0.0002,
+       0.0073
+      ],
+      "k": 1,
+      "n": 771,
+      "p": 0.0013,
+      "small": false
+     },
+     "merge": {
+      "ci": [
+       0.8515,
+       0.8993
+      ],
+      "k": 637,
+      "n": 726,
+      "p": 0.8774,
+      "small": false
+     },
+     "prs": 771
+    },
+    {
+     "author": "user_94e2602180",
+     "declared_share": {
+      "ci": [
+       0.0028,
+       0.0152
+      ],
+      "k": 5,
+      "n": 763,
+      "p": 0.0066,
+      "small": false
+     },
+     "merge": {
+      "ci": [
+       0.8528,
+       0.9028
+      ],
+      "k": 572,
+      "n": 650,
+      "p": 0.88,
+      "small": false
+     },
+     "prs": 763
+    },
+    {
+     "author": "user_166bc2bcb8",
+     "declared_share": {
+      "ci": [
+       0.0,
+       0.0052
+      ],
+      "k": 0,
+      "n": 742,
+      "p": 0.0,
+      "small": false
+     },
+     "merge": {
+      "ci": [
+       0.8244,
+       0.8757
+      ],
+      "k": 627,
+      "n": 736,
+      "p": 0.8519,
+      "small": false
+     },
+     "prs": 742
+    },
+    {
+     "author": "user_cef26db768",
+     "declared_share": {
+      "ci": [
+       0.4732,
+       0.5496
+      ],
+      "k": 335,
+      "n": 655,
+      "p": 0.5115,
+      "small": false
+     },
+     "merge": {
+      "ci": [
+       0.748,
+       0.8135
+      ],
+      "k": 475,
+      "n": 607,
+      "p": 0.7825,
+      "small": false
+     },
+     "prs": 655
+    },
+    {
+     "author": "user_a1b340a2dd",
+     "declared_share": {
+      "ci": [
+       0.0009,
+       0.0114
+      ],
+      "k": 2,
+      "n": 638,
+      "p": 0.0031,
+      "small": false
+     },
+     "merge": {
+      "ci": [
+       0.9523,
+       0.9806
+      ],
+      "k": 572,
+      "n": 590,
+      "p": 0.9695,
+      "small": false
+     },
+     "prs": 638
+    },
+    {
+     "author": "user_8b713a4f94",
+     "declared_share": {
+      "ci": [
+       0.0,
+       0.006
+      ],
+      "k": 0,
+      "n": 633,
+      "p": 0.0,
+      "small": false
+     },
+     "merge": {
+      "ci": [
+       0.8363,
+       0.8921
+      ],
+      "k": 494,
+      "n": 570,
+      "p": 0.8667,
+      "small": false
+     },
+     "prs": 633
+    },
+    {
+     "author": "user_7d771a3d53",
+     "declared_share": {
+      "ci": [
+       0.001,
+       0.0132
+      ],
+      "k": 2,
+      "n": 547,
+      "p": 0.0037,
+      "small": false
+     },
+     "merge": {
+      "ci": [
+       0.957,
+       0.9857
+      ],
+      "k": 470,
+      "n": 482,
+      "p": 0.9751,
+      "small": false
+     },
+     "prs": 547
+    },
+    {
+     "author": "user_d9246139f7",
+     "declared_share": {
+      "ci": [
+       0.0648,
+       0.113
+      ],
+      "k": 45,
+      "n": 524,
+      "p": 0.0859,
+      "small": false
+     },
+     "merge": {
+      "ci": [
+       0.9528,
+       0.983
+      ],
+      "k": 478,
+      "n": 492,
+      "p": 0.9715,
+      "small": false
+     },
+     "prs": 524
+    },
+    {
+     "author": "user_a539a3866e",
+     "declared_share": {
+      "ci": [
+       0.0115,
+       0.0386
+      ],
+      "k": 10,
+      "n": 472,
+      "p": 0.0212,
+      "small": false
+     },
+     "merge": {
+      "ci": [
+       0.8699,
+       0.9251
+      ],
+      "k": 409,
+      "n": 454,
+      "p": 0.9009,
+      "small": false
+     },
+     "prs": 472
+    },
+    {
+     "author": "user_a0f7bf9a3c",
+     "declared_share": {
+      "ci": [
+       0.1794,
+       0.2604
+      ],
+      "k": 86,
+      "n": 396,
+      "p": 0.2172,
+      "small": false
+     },
+     "merge": {
+      "ci": [
+       0.9121,
+       0.9606
+      ],
+      "k": 350,
+      "n": 372,
+      "p": 0.9409,
+      "small": false
+     },
+     "prs": 396
+    }
+   ],
+   "without_top3_declared": {
+    "declared": {
+     "ci": [
+      0.6024,
+      0.6569
+     ],
+     "k": 758,
+     "n": 1203,
+     "p": 0.6301,
+     "small": false
+    },
+    "undeclared": {
+     "ci": [
+      0.8773,
+      0.8877
+     ],
+     "k": 12939,
+     "n": 14660,
+     "p": 0.8826,
+     "small": false
+    }
+   }
+  }
+ },
+ "review_mix": {
+  "TauCetiProject/TauCeti": {
+   "ai_share_of_review": {
+    "ci": [
+     0.9837,
+     0.9899
+    ],
+    "k": 5004,
+    "n": 5069,
+    "p": 0.9872,
+    "small": false
+   },
+   "prs_with_any_human_unmarked": {
+    "ci": [
+     0.0203,
+     0.0413
+    ],
+    "k": 29,
+    "n": 1000,
+    "p": 0.029,
+    "small": false
+   },
+   "prs_with_any_rubric": {
+    "ci": [
+     0.5612,
+     0.6221
+    ],
+    "k": 592,
+    "n": 1000,
+    "p": 0.592,
+    "small": false
+   },
+   "types": {
+    "ai_machine_other": 2150,
+    "ai_rubric": 2848,
+    "ai_selflabelled": 6,
+    "author": 1613,
+    "bot": 3096,
+    "human_unmarked": 65
+   }
+  },
+  "google-deepmind/formal-conjectures": {
+   "ai_share_of_review": {
+    "ci": [
+     0.002,
+     0.0071
+    ],
+    "k": 9,
+    "n": 2401,
+    "p": 0.0037,
+    "small": false
+   },
+   "prs_with_any_human_unmarked": {
+    "ci": [
+     0.6607,
+     0.7179
+    ],
+    "k": 690,
+    "n": 1000,
+    "p": 0.69,
+    "small": false
+   },
+   "prs_with_any_rubric": {
+    "ci": [
+     0.0,
+     0.0038
+    ],
+    "k": 0,
+    "n": 1000,
+    "p": 0.0,
+    "small": false
+   },
+   "types": {
+    "ai_selflabelled": 9,
+    "author": 851,
+    "bot": 164,
+    "human_unmarked": 2392
+   }
+  },
+  "leanprover-community/mathlib4": {
+   "ai_share_of_review": {
+    "ci": [
+     0.0046,
+     0.0072
+    ],
+    "k": 79,
+    "n": 13751,
+    "p": 0.0057,
+    "small": false
+   },
+   "prs_with_any_human_unmarked": {
+    "ci": [
+     0.7527,
+     0.7843
+    ],
+    "k": 2106,
+    "n": 2739,
+    "p": 0.7689,
+    "small": false
+   },
+   "prs_with_any_rubric": {
+    "ci": [
+     0.0,
+     0.0014
+    ],
+    "k": 0,
+    "n": 2739,
+    "p": 0.0,
+    "small": false
+   },
+   "types": {
+    "ai_selflabelled": 79,
+    "author": 6892,
+    "bot": 8694,
+    "human_unmarked": 13672
+   }
+  }
+ },
+ "rubric_model_known": 2848,
+ "rubric_names": {
+  "api-design": 567,
+  "attribution": 66,
+  "correctness": 52,
+  "documentation": 337,
+  "generality": 365,
+  "naming": 229,
+  "placement": 362,
+  "proof-quality": 384,
+  "quality-pass": 13,
+  "reuse": 435,
+  "scope": 38
+ },
+ "rubric_total": 2848,
+ "sampled_bodies": {
+  "TauCetiProject/TauCeti": {
+   "fetched": 1000,
+   "wanted": 1000
+  },
+  "google-deepmind/formal-conjectures": {
+   "fetched": 1000,
+   "wanted": 1000
+  },
+  "leanprover-community/mathlib4": {
+   "fetched": 2739,
+   "wanted": 2739
+  }
+ },
+ "seed": 20261125,
+ "size": {
+  "TauCetiProject/TauCeti": {
+   "comments_sampled": 9778,
+   "comments_total_count": 157228,
+   "prs": 45181,
+   "prs_nonbot": 31567,
+   "reviews_total_count": 278152
+  },
+  "google-deepmind/formal-conjectures": {
+   "comments_sampled": 3416,
+   "comments_total_count": 5649,
+   "prs": 5493,
+   "prs_nonbot": 5483,
+   "reviews_total_count": 11205
+  },
+  "leanprover-community/mathlib4": {
+   "comments_sampled": 29337,
+   "comments_total_count": 112805,
+   "prs": 20385,
+   "prs_nonbot": 19758,
+   "reviews_total_count": 76112
+  }
+ },
+ "time_to_land": {
+  "TauCetiProject/TauCeti|declared": {
+   "ci": [
+    0.401,
+    0.423
+   ],
+   "median": 0.412,
+   "n": 21408,
+   "small": false
+  },
+  "TauCetiProject/TauCeti|undeclared": {
+   "ci": [
+    0.573,
+    0.643
+   ],
+   "median": 0.612,
+   "n": 6971,
+   "small": false
+  },
+  "google-deepmind/formal-conjectures|declared": {
+   "ci": [
+    2.487,
+    4.159
+   ],
+   "median": 3.353,
+   "n": 908,
+   "small": false
+  },
+  "google-deepmind/formal-conjectures|undeclared": {
+   "ci": [
+    1.273,
+    1.694
+   ],
+   "median": 1.547,
+   "n": 2144,
+   "small": false
+  },
+  "leanprover-community/mathlib4|declared": {
+   "ci": [
+    4.402,
+    6.285
+   ],
+   "median": 5.069,
+   "n": 1186,
+   "small": false
+  },
+  "leanprover-community/mathlib4|undeclared": {
+   "ci": [
+    4.231,
+    4.781
+   ],
+   "median": 4.485,
+   "n": 13347,
+   "small": false
+  }
+ },
+ "truncated_prs": {
+  "TauCetiProject/TauCeti": 3,
+  "google-deepmind/formal-conjectures": 0,
+  "leanprover-community/mathlib4": 6
+ },
+ "verdict_missing": 0,
+ "windows": {
+  "TauCetiProject/TauCeti": null,
+  "google-deepmind/formal-conjectures": null,
+  "leanprover-community/mathlib4": "2025-06-15"
+ }
+}

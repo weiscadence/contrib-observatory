@@ -1,0 +1,6 @@
+c47c92377d34e9dc606f488507a37b51600faff535cfe4f32149665f7195fb7c  snapshot/per-pr.json   # original seal; file not shipped (third-party text), refetch per FETCH.md
+5cb6be355c0cd0b249acc9fff9cd505aeb7741cd467d59df7c8269ce77672730  snapshot/pr-ledger.json   # original seal; file not shipped (third-party text), refetch per FETCH.md
+3e87a067eb14f4eaf7fe069c35612cba886de81f4aa09209226cfc3c69b591bd  snapshot/reviews.jsonl   # original seal; file not shipped (third-party text), refetch per FETCH.md
+96935f95caaa356499012f337916d4f4869882fc4fbd2d519b6194de7c97877e  pr-meta.json   # original seal; file not shipped (third-party text), refetch per FETCH.md
+3272a48b2aa9395d06147a9d7211551bc75c126c386a9019c66afaf2f359553c  ci-evidence.json
+065fdc666db509abe7ec104e25e52521bbde76c4c4009ad071e93c5542cf5a7a  provenance-backfill-2026-11-25.jsonl

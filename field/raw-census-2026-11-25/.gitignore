@@ -1,0 +1,3 @@
+# raw pages are large (hundreds of MB); sealed by SHA256SUMS (tracked). Refetch: field/census.py
+*/meta/*.json
+*/bodies/*.json

@@ -1,0 +1,1232 @@
+{
+ "_ablation_logreg_nodecl": {
+  "cutoffs": {
+   "M30@2026-07-01": {
+    "auroc": 0.8264,
+    "bal_acc": 0.6174,
+    "brier": 0.1091,
+    "n": 24036,
+    "pos_rate": 0.8345,
+    "within_repo": 0.6488
+   },
+   "M30@2026-08-01": {
+    "auroc": 0.8161,
+    "auroc_ci": [
+     0.8068,
+     0.8246
+    ],
+    "bal_acc": 0.6144,
+    "brier": 0.0949,
+    "n": 21756,
+    "pos_rate": 0.8539,
+    "within_repo": 0.6466
+   },
+   "M30@2026-09-01": {
+    "auroc": 0.8162,
+    "bal_acc": 0.6251,
+    "brier": 0.0883,
+    "n": 16886,
+    "pos_rate": 0.8606,
+    "within_repo": 0.6441
+   },
+   "R@2026-07-01": {
+    "exact": 0.5618,
+    "mae": 0.5966,
+    "mean_label": 0.868,
+    "n": 1844,
+    "within_repo": 0.5504
+   },
+   "R@2026-08-01": {
+    "exact": 0.6479,
+    "mae": 0.4961,
+    "mean_label": 0.778,
+    "n": 1596,
+    "within_repo": 0.4843
+   },
+   "R@2026-09-01": {
+    "exact": 0.6614,
+    "mae": 0.4649,
+    "mean_label": 0.715,
+    "n": 1317,
+    "within_repo": 0.4662
+   },
+   "T7@2026-07-01": {
+    "auroc": 0.6318,
+    "bal_acc": 0.5894,
+    "brier": 0.2623,
+    "n": 2439,
+    "pos_rate": 0.4367,
+    "within_repo": 0.5196
+   },
+   "T7@2026-08-01": {
+    "auroc": 0.6943,
+    "auroc_ci": [
+     0.6765,
+     0.7193
+    ],
+    "bal_acc": 0.6938,
+    "brier": 0.2266,
+    "n": 2098,
+    "pos_rate": 0.428,
+    "within_repo": 0.5226
+   },
+   "T7@2026-09-01": {
+    "auroc": 0.7078,
+    "bal_acc": 0.6616,
+    "brier": 0.1963,
+    "n": 1728,
+    "pos_rate": 0.4358,
+    "within_repo": 0.5297
+   }
+  },
+  "decoy": {
+   "M30": {
+    "chance": 0.5,
+    "correct": 101,
+    "n": 200,
+    "p_value": 0.471826
+   },
+   "R": {
+    "chance": 0.25,
+    "correct": 1,
+    "n": 9,
+    "p_value": 0.924915
+   },
+   "T7": {
+    "chance": 0.5,
+    "correct": 7,
+    "n": 11,
+    "p_value": 0.274414
+   }
+  },
+  "leak_flag": false,
+  "missing": 0,
+  "strata": {
+   "M30@2026-08-01|declared=declared": {
+    "auroc": 0.7928,
+    "bal_acc": 0.6228,
+    "brier": 0.0725,
+    "n": 14948,
+    "pos_rate": 0.897
+   },
+   "M30@2026-08-01|declared=undeclared": {
+    "auroc": 0.7932,
+    "bal_acc": 0.6021,
+    "brier": 0.1443,
+    "n": 6808,
+    "pos_rate": 0.7594
+   },
+   "M30@2026-08-01|repo=TauCeti": {
+    "auroc": 0.5909,
+    "bal_acc": 0.5,
+    "brier": 0.0544,
+    "n": 17010,
+    "pos_rate": 0.9433
+   },
+   "M30@2026-08-01|repo=formal-conjectures": {
+    "auroc": 0.696,
+    "bal_acc": 0.654,
+    "brier": 0.2196,
+    "n": 1966,
+    "pos_rate": 0.5849
+   },
+   "M30@2026-08-01|repo=mathlib4": {
+    "auroc": 0.6529,
+    "bal_acc": 0.5918,
+    "brier": 0.2551,
+    "n": 2780,
+    "pos_rate": 0.4975
+   },
+   "R@2026-08-01|declared=declared": {
+    "exact": 0.6283,
+    "mae": 0.5314,
+    "mean_label": 0.829,
+    "n": 1224
+   },
+   "R@2026-08-01|declared=undeclared": {
+    "exact": 0.7124,
+    "mae": 0.38,
+    "mean_label": 0.61,
+    "n": 372
+   },
+   "R@2026-08-01|repo=TauCeti": {
+    "exact": 0.9292,
+    "mae": 0.1259,
+    "mean_label": 0.039,
+    "n": 636
+   },
+   "R@2026-08-01|repo=formal-conjectures": {
+    "exact": 0.6622,
+    "mae": 0.4568,
+    "mean_label": 1.067,
+    "n": 299
+   },
+   "R@2026-08-01|repo=mathlib4": {
+    "exact": 0.3707,
+    "mae": 0.8701,
+    "mean_label": 1.359,
+    "n": 661
+   },
+   "T7@2026-08-01|declared=declared": {
+    "auroc": 0.6897,
+    "bal_acc": 0.6884,
+    "brier": 0.2311,
+    "n": 1657,
+    "pos_rate": 0.4237
+   },
+   "T7@2026-08-01|declared=undeclared": {
+    "auroc": 0.778,
+    "bal_acc": 0.724,
+    "brier": 0.2096,
+    "n": 441,
+    "pos_rate": 0.4444
+   },
+   "T7@2026-08-01|repo=TauCeti": {
+    "auroc": 0.488,
+    "bal_acc": 0.4917,
+    "brier": 0.1509,
+    "n": 627,
+    "pos_rate": 0.0335
+   },
+   "T7@2026-08-01|repo=formal-conjectures": {
+    "auroc": 0.5701,
+    "bal_acc": 0.5875,
+    "brier": 0.2486,
+    "n": 437,
+    "pos_rate": 0.7346
+   },
+   "T7@2026-08-01|repo=mathlib4": {
+    "auroc": 0.5096,
+    "bal_acc": 0.5064,
+    "brier": 0.2631,
+    "n": 1034,
+    "pos_rate": 0.5377
+   }
+  }
+ },
+ "_leak_selftest": {
+  "cutoffs": {
+   "M30@2026-07-01": {
+    "auroc": 1.0,
+    "bal_acc": 1.0,
+    "brier": 0.0,
+    "n": 24036,
+    "pos_rate": 0.8345,
+    "within_repo": 1.0
+   },
+   "M30@2026-08-01": {
+    "auroc": 1.0,
+    "auroc_ci": [
+     1.0,
+     1.0
+    ],
+    "bal_acc": 1.0,
+    "brier": 0.0,
+    "n": 21756,
+    "pos_rate": 0.8539,
+    "within_repo": 1.0
+   },
+   "M30@2026-09-01": {
+    "auroc": 1.0,
+    "bal_acc": 1.0,
+    "brier": 0.0,
+    "n": 16886,
+    "pos_rate": 0.8606,
+    "within_repo": 1.0
+   },
+   "R@2026-07-01": {
+    "exact": 1.0,
+    "mae": 0.0,
+    "mean_label": 0.868,
+    "n": 1844,
+    "within_repo": 0.0
+   },
+   "R@2026-08-01": {
+    "exact": 1.0,
+    "mae": 0.0,
+    "mean_label": 0.778,
+    "n": 1596,
+    "within_repo": 0.0
+   },
+   "R@2026-09-01": {
+    "exact": 1.0,
+    "mae": 0.0,
+    "mean_label": 0.715,
+    "n": 1317,
+    "within_repo": 0.0
+   },
+   "T7@2026-07-01": {
+    "auroc": 1.0,
+    "bal_acc": 1.0,
+    "brier": 0.0,
+    "n": 2439,
+    "pos_rate": 0.4367,
+    "within_repo": 1.0
+   },
+   "T7@2026-08-01": {
+    "auroc": 1.0,
+    "auroc_ci": [
+     1.0,
+     1.0
+    ],
+    "bal_acc": 1.0,
+    "brier": 0.0,
+    "n": 2098,
+    "pos_rate": 0.428,
+    "within_repo": 1.0
+   },
+   "T7@2026-09-01": {
+    "auroc": 1.0,
+    "bal_acc": 1.0,
+    "brier": 0.0,
+    "n": 1728,
+    "pos_rate": 0.4358,
+    "within_repo": 1.0
+   }
+  },
+  "decoy": {
+   "M30": {
+    "chance": 0.5,
+    "correct": 200,
+    "n": 200,
+    "p_value": 0.0
+   },
+   "R": {
+    "chance": 0.25,
+    "correct": 9,
+    "n": 9,
+    "p_value": 4e-06
+   },
+   "T7": {
+    "chance": 0.5,
+    "correct": 11,
+    "n": 11,
+    "p_value": 0.000488
+   }
+  },
+  "leak_flag": true,
+  "missing": 0,
+  "strata": {
+   "M30@2026-08-01|declared=declared": {
+    "auroc": 1.0,
+    "bal_acc": 1.0,
+    "brier": 0.0,
+    "n": 14948,
+    "pos_rate": 0.897
+   },
+   "M30@2026-08-01|declared=undeclared": {
+    "auroc": 1.0,
+    "bal_acc": 1.0,
+    "brier": 0.0,
+    "n": 6808,
+    "pos_rate": 0.7594
+   },
+   "M30@2026-08-01|repo=TauCeti": {
+    "auroc": 1.0,
+    "bal_acc": 1.0,
+    "brier": 0.0,
+    "n": 17010,
+    "pos_rate": 0.9433
+   },
+   "M30@2026-08-01|repo=formal-conjectures": {
+    "auroc": 1.0,
+    "bal_acc": 1.0,
+    "brier": 0.0,
+    "n": 1966,
+    "pos_rate": 0.5849
+   },
+   "M30@2026-08-01|repo=mathlib4": {
+    "auroc": 1.0,
+    "bal_acc": 1.0,
+    "brier": 0.0,
+    "n": 2780,
+    "pos_rate": 0.4975
+   },
+   "R@2026-08-01|declared=declared": {
+    "exact": 1.0,
+    "mae": 0.0,
+    "mean_label": 0.829,
+    "n": 1224
+   },
+   "R@2026-08-01|declared=undeclared": {
+    "exact": 1.0,
+    "mae": 0.0,
+    "mean_label": 0.61,
+    "n": 372
+   },
+   "R@2026-08-01|repo=TauCeti": {
+    "exact": 1.0,
+    "mae": 0.0,
+    "mean_label": 0.039,
+    "n": 636
+   },
+   "R@2026-08-01|repo=formal-conjectures": {
+    "exact": 1.0,
+    "mae": 0.0,
+    "mean_label": 1.067,
+    "n": 299
+   },
+   "R@2026-08-01|repo=mathlib4": {
+    "exact": 1.0,
+    "mae": 0.0,
+    "mean_label": 1.359,
+    "n": 661
+   },
+   "T7@2026-08-01|declared=declared": {
+    "auroc": 1.0,
+    "bal_acc": 1.0,
+    "brier": 0.0,
+    "n": 1657,
+    "pos_rate": 0.4237
+   },
+   "T7@2026-08-01|declared=undeclared": {
+    "auroc": 1.0,
+    "bal_acc": 1.0,
+    "brier": 0.0,
+    "n": 441,
+    "pos_rate": 0.4444
+   },
+   "T7@2026-08-01|repo=TauCeti": {
+    "auroc": 1.0,
+    "bal_acc": 1.0,
+    "brier": 0.0,
+    "n": 627,
+    "pos_rate": 0.0335
+   },
+   "T7@2026-08-01|repo=formal-conjectures": {
+    "auroc": 1.0,
+    "bal_acc": 1.0,
+    "brier": 0.0,
+    "n": 437,
+    "pos_rate": 0.7346
+   },
+   "T7@2026-08-01|repo=mathlib4": {
+    "auroc": 1.0,
+    "bal_acc": 1.0,
+    "brier": 0.0,
+    "n": 1034,
+    "pos_rate": 0.5377
+   }
+  }
+ },
+ "author_hist": {
+  "cutoffs": {
+   "M30@2026-07-01": {
+    "auroc": 0.7793,
+    "bal_acc": 0.5605,
+    "brier": 0.1176,
+    "n": 24036,
+    "pos_rate": 0.8345,
+    "within_repo": 0.6499
+   },
+   "M30@2026-08-01": {
+    "auroc": 0.7831,
+    "auroc_ci": [
+     0.774,
+     0.7916
+    ],
+    "bal_acc": 0.5629,
+    "brier": 0.1057,
+    "n": 21756,
+    "pos_rate": 0.8539,
+    "within_repo": 0.6516
+   },
+   "M30@2026-09-01": {
+    "auroc": 0.7895,
+    "bal_acc": 0.5321,
+    "brier": 0.0994,
+    "n": 16886,
+    "pos_rate": 0.8606,
+    "within_repo": 0.65
+   },
+   "R@2026-07-01": {
+    "exact": 0.6388,
+    "mae": 0.5001,
+    "mean_label": 0.868,
+    "n": 1844,
+    "within_repo": 0.4749
+   },
+   "R@2026-08-01": {
+    "exact": 0.661,
+    "mae": 0.4781,
+    "mean_label": 0.778,
+    "n": 1596,
+    "within_repo": 0.4791
+   },
+   "R@2026-09-01": {
+    "exact": 0.653,
+    "mae": 0.4554,
+    "mean_label": 0.715,
+    "n": 1317,
+    "within_repo": 0.4676
+   },
+   "T7@2026-07-01": {
+    "auroc": 0.7034,
+    "bal_acc": 0.6153,
+    "brier": 0.206,
+    "n": 2439,
+    "pos_rate": 0.4367,
+    "within_repo": 0.5271
+   },
+   "T7@2026-08-01": {
+    "auroc": 0.7216,
+    "auroc_ci": [
+     0.7043,
+     0.7414
+    ],
+    "bal_acc": 0.6219,
+    "brier": 0.1952,
+    "n": 2098,
+    "pos_rate": 0.428,
+    "within_repo": 0.5222
+   },
+   "T7@2026-09-01": {
+    "auroc": 0.7375,
+    "bal_acc": 0.6161,
+    "brier": 0.1889,
+    "n": 1728,
+    "pos_rate": 0.4358,
+    "within_repo": 0.5684
+   }
+  },
+  "decoy": {
+   "M30": {
+    "chance": 0.5,
+    "correct": 105,
+    "n": 200,
+    "p_value": 0.262311
+   },
+   "R": {
+    "chance": 0.25,
+    "correct": 2,
+    "n": 9,
+    "p_value": 0.699661
+   },
+   "T7": {
+    "chance": 0.5,
+    "correct": 7,
+    "n": 11,
+    "p_value": 0.274414
+   }
+  },
+  "leak_flag": false,
+  "missing": 0,
+  "strata": {
+   "M30@2026-08-01|declared=declared": {
+    "auroc": 0.7692,
+    "bal_acc": 0.5392,
+    "brier": 0.0775,
+    "n": 14948,
+    "pos_rate": 0.897
+   },
+   "M30@2026-08-01|declared=undeclared": {
+    "auroc": 0.7758,
+    "bal_acc": 0.5818,
+    "brier": 0.1676,
+    "n": 6808,
+    "pos_rate": 0.7594
+   },
+   "M30@2026-08-01|repo=TauCeti": {
+    "auroc": 0.6096,
+    "bal_acc": 0.5002,
+    "brier": 0.0534,
+    "n": 17010,
+    "pos_rate": 0.9433
+   },
+   "M30@2026-08-01|repo=formal-conjectures": {
+    "auroc": 0.6996,
+    "bal_acc": 0.6296,
+    "brier": 0.2296,
+    "n": 1966,
+    "pos_rate": 0.5849
+   },
+   "M30@2026-08-01|repo=mathlib4": {
+    "auroc": 0.6457,
+    "bal_acc": 0.5143,
+    "brier": 0.3381,
+    "n": 2780,
+    "pos_rate": 0.4975
+   },
+   "R@2026-08-01|declared=declared": {
+    "exact": 0.643,
+    "mae": 0.5069,
+    "mean_label": 0.829,
+    "n": 1224
+   },
+   "R@2026-08-01|declared=undeclared": {
+    "exact": 0.7204,
+    "mae": 0.3834,
+    "mean_label": 0.61,
+    "n": 372
+   },
+   "R@2026-08-01|repo=TauCeti": {
+    "exact": 0.967,
+    "mae": 0.0716,
+    "mean_label": 0.039,
+    "n": 636
+   },
+   "R@2026-08-01|repo=formal-conjectures": {
+    "exact": 0.6622,
+    "mae": 0.5114,
+    "mean_label": 1.067,
+    "n": 299
+   },
+   "R@2026-08-01|repo=mathlib4": {
+    "exact": 0.3661,
+    "mae": 0.8542,
+    "mean_label": 1.359,
+    "n": 661
+   },
+   "T7@2026-08-01|declared=declared": {
+    "auroc": 0.7176,
+    "bal_acc": 0.6483,
+    "brier": 0.1977,
+    "n": 1657,
+    "pos_rate": 0.4237
+   },
+   "T7@2026-08-01|declared=undeclared": {
+    "auroc": 0.7755,
+    "bal_acc": 0.5362,
+    "brier": 0.1859,
+    "n": 441,
+    "pos_rate": 0.4444
+   },
+   "T7@2026-08-01|repo=TauCeti": {
+    "auroc": 0.5265,
+    "bal_acc": 0.5,
+    "brier": 0.0324,
+    "n": 627,
+    "pos_rate": 0.0335
+   },
+   "T7@2026-08-01|repo=formal-conjectures": {
+    "auroc": 0.4938,
+    "bal_acc": 0.4463,
+    "brier": 0.2729,
+    "n": 437,
+    "pos_rate": 0.7346
+   },
+   "T7@2026-08-01|repo=mathlib4": {
+    "auroc": 0.5463,
+    "bal_acc": 0.5171,
+    "brier": 0.2612,
+    "n": 1034,
+    "pos_rate": 0.5377
+   }
+  }
+ },
+ "logreg": {
+  "cutoffs": {
+   "M30@2026-07-01": {
+    "auroc": 0.8016,
+    "bal_acc": 0.6037,
+    "brier": 0.1147,
+    "n": 24036,
+    "pos_rate": 0.8345,
+    "within_repo": 0.6078
+   },
+   "M30@2026-08-01": {
+    "auroc": 0.8141,
+    "auroc_ci": [
+     0.8051,
+     0.8231
+    ],
+    "bal_acc": 0.5916,
+    "brier": 0.097,
+    "n": 21756,
+    "pos_rate": 0.8539,
+    "within_repo": 0.6188
+   },
+   "M30@2026-09-01": {
+    "auroc": 0.815,
+    "bal_acc": 0.5868,
+    "brier": 0.0917,
+    "n": 16886,
+    "pos_rate": 0.8606,
+    "within_repo": 0.6003
+   },
+   "R@2026-07-01": {
+    "exact": 0.4588,
+    "mae": 0.8677,
+    "mean_label": 0.868,
+    "n": 1844,
+    "within_repo": 0.8525
+   },
+   "R@2026-08-01": {
+    "exact": 0.5044,
+    "mae": 0.7782,
+    "mean_label": 0.778,
+    "n": 1596,
+    "within_repo": 0.8216
+   },
+   "R@2026-09-01": {
+    "exact": 0.5277,
+    "mae": 0.7145,
+    "mean_label": 0.715,
+    "n": 1317,
+    "within_repo": 0.7868
+   },
+   "T7@2026-07-01": {
+    "auroc": 0.6212,
+    "bal_acc": 0.5422,
+    "brier": 0.2719,
+    "n": 2439,
+    "pos_rate": 0.4367,
+    "within_repo": 0.5205
+   },
+   "T7@2026-08-01": {
+    "auroc": 0.6922,
+    "auroc_ci": [
+     0.6715,
+     0.7148
+    ],
+    "bal_acc": 0.6936,
+    "brier": 0.2319,
+    "n": 2098,
+    "pos_rate": 0.428,
+    "within_repo": 0.5293
+   },
+   "T7@2026-09-01": {
+    "auroc": 0.7231,
+    "bal_acc": 0.6704,
+    "brier": 0.1982,
+    "n": 1728,
+    "pos_rate": 0.4358,
+    "within_repo": 0.5049
+   }
+  },
+  "decoy": {
+   "M30": {
+    "chance": 0.5,
+    "correct": 95,
+    "n": 200,
+    "p_value": 0.781623
+   },
+   "R": {
+    "chance": 0.25,
+    "correct": 0,
+    "n": 9,
+    "p_value": 1.0
+   },
+   "T7": {
+    "chance": 0.5,
+    "correct": 7,
+    "n": 11,
+    "p_value": 0.274414
+   }
+  },
+  "leak_flag": false,
+  "missing": 0,
+  "strata": {
+   "M30@2026-08-01|declared=declared": {
+    "auroc": 0.8077,
+    "bal_acc": 0.6651,
+    "brier": 0.0733,
+    "n": 14948,
+    "pos_rate": 0.897
+   },
+   "M30@2026-08-01|declared=undeclared": {
+    "auroc": 0.7977,
+    "bal_acc": 0.5271,
+    "brier": 0.1492,
+    "n": 6808,
+    "pos_rate": 0.7594
+   },
+   "M30@2026-08-01|repo=TauCeti": {
+    "auroc": 0.5899,
+    "bal_acc": 0.5005,
+    "brier": 0.0552,
+    "n": 17010,
+    "pos_rate": 0.9433
+   },
+   "M30@2026-08-01|repo=formal-conjectures": {
+    "auroc": 0.6064,
+    "bal_acc": 0.526,
+    "brier": 0.25,
+    "n": 1966,
+    "pos_rate": 0.5849
+   },
+   "M30@2026-08-01|repo=mathlib4": {
+    "auroc": 0.6602,
+    "bal_acc": 0.6041,
+    "brier": 0.2448,
+    "n": 2780,
+    "pos_rate": 0.4975
+   },
+   "R@2026-08-01|declared=declared": {
+    "exact": 0.4894,
+    "mae": 0.8292,
+    "mean_label": 0.829,
+    "n": 1224
+   },
+   "R@2026-08-01|declared=undeclared": {
+    "exact": 0.5538,
+    "mae": 0.6102,
+    "mean_label": 0.61,
+    "n": 372
+   },
+   "R@2026-08-01|repo=TauCeti": {
+    "exact": 0.967,
+    "mae": 0.0393,
+    "mean_label": 0.039,
+    "n": 636
+   },
+   "R@2026-08-01|repo=formal-conjectures": {
+    "exact": 0.1605,
+    "mae": 1.0669,
+    "mean_label": 1.067,
+    "n": 299
+   },
+   "R@2026-08-01|repo=mathlib4": {
+    "exact": 0.2148,
+    "mae": 1.3585,
+    "mean_label": 1.359,
+    "n": 661
+   },
+   "T7@2026-08-01|declared=declared": {
+    "auroc": 0.672,
+    "bal_acc": 0.6941,
+    "brier": 0.2313,
+    "n": 1657,
+    "pos_rate": 0.4237
+   },
+   "T7@2026-08-01|declared=undeclared": {
+    "auroc": 0.7961,
+    "bal_acc": 0.6872,
+    "brier": 0.234,
+    "n": 441,
+    "pos_rate": 0.4444
+   },
+   "T7@2026-08-01|repo=TauCeti": {
+    "auroc": 0.5304,
+    "bal_acc": 0.6106,
+    "brier": 0.1749,
+    "n": 627,
+    "pos_rate": 0.0335
+   },
+   "T7@2026-08-01|repo=formal-conjectures": {
+    "auroc": 0.5432,
+    "bal_acc": 0.5214,
+    "brier": 0.2456,
+    "n": 437,
+    "pos_rate": 0.7346
+   },
+   "T7@2026-08-01|repo=mathlib4": {
+    "auroc": 0.5143,
+    "bal_acc": 0.5178,
+    "brier": 0.2606,
+    "n": 1034,
+    "pos_rate": 0.5377
+   }
+  }
+ },
+ "prior": {
+  "cutoffs": {
+   "M30@2026-07-01": {
+    "auroc": 0.5,
+    "bal_acc": 0.5,
+    "brier": 0.1781,
+    "n": 24036,
+    "pos_rate": 0.8345,
+    "within_repo": 0.5
+   },
+   "M30@2026-08-01": {
+    "auroc": 0.5,
+    "auroc_ci": [
+     0.5,
+     0.5
+    ],
+    "bal_acc": 0.5,
+    "brier": 0.1722,
+    "n": 21756,
+    "pos_rate": 0.8539,
+    "within_repo": 0.5
+   },
+   "M30@2026-09-01": {
+    "auroc": 0.5,
+    "bal_acc": 0.5,
+    "brier": 0.155,
+    "n": 16886,
+    "pos_rate": 0.8606,
+    "within_repo": 0.5
+   },
+   "R@2026-07-01": {
+    "exact": 0.3194,
+    "mae": 0.7852,
+    "mean_label": 0.868,
+    "n": 1844,
+    "within_repo": 0.7216
+   },
+   "R@2026-08-01": {
+    "exact": 0.3001,
+    "mae": 0.787,
+    "mean_label": 0.778,
+    "n": 1596,
+    "within_repo": 0.7165
+   },
+   "R@2026-09-01": {
+    "exact": 0.3022,
+    "mae": 0.7699,
+    "mean_label": 0.715,
+    "n": 1317,
+    "within_repo": 0.6953
+   },
+   "T7@2026-07-01": {
+    "auroc": 0.5,
+    "bal_acc": 0.5,
+    "brier": 0.2781,
+    "n": 2439,
+    "pos_rate": 0.4367,
+    "within_repo": 0.5
+   },
+   "T7@2026-08-01": {
+    "auroc": 0.5,
+    "auroc_ci": [
+     0.5,
+     0.5
+    ],
+    "bal_acc": 0.5,
+    "brier": 0.273,
+    "n": 2098,
+    "pos_rate": 0.428,
+    "within_repo": 0.5
+   },
+   "T7@2026-09-01": {
+    "auroc": 0.5,
+    "bal_acc": 0.5,
+    "brier": 0.2628,
+    "n": 1728,
+    "pos_rate": 0.4358,
+    "within_repo": 0.5
+   }
+  },
+  "decoy": {
+   "M30": {
+    "chance": 0.5,
+    "correct": 103,
+    "n": 200,
+    "p_value": 0.361886
+   },
+   "R": {
+    "chance": 0.25,
+    "correct": 4,
+    "n": 9,
+    "p_value": 0.165726
+   },
+   "T7": {
+    "chance": 0.5,
+    "correct": 8,
+    "n": 11,
+    "p_value": 0.113281
+   }
+  },
+  "leak_flag": false,
+  "missing": 0,
+  "strata": {
+   "M30@2026-08-01|declared=declared": {
+    "auroc": 0.5,
+    "bal_acc": 0.5,
+    "brier": 0.1605,
+    "n": 14948,
+    "pos_rate": 0.897
+   },
+   "M30@2026-08-01|declared=undeclared": {
+    "auroc": 0.5,
+    "bal_acc": 0.5,
+    "brier": 0.1979,
+    "n": 6808,
+    "pos_rate": 0.7594
+   },
+   "M30@2026-08-01|repo=TauCeti": {
+    "auroc": 0.5,
+    "bal_acc": 0.5,
+    "brier": 0.1479,
+    "n": 17010,
+    "pos_rate": 0.9433
+   },
+   "M30@2026-08-01|repo=formal-conjectures": {
+    "auroc": 0.5,
+    "bal_acc": 0.5,
+    "brier": 0.2454,
+    "n": 1966,
+    "pos_rate": 0.5849
+   },
+   "M30@2026-08-01|repo=mathlib4": {
+    "auroc": 0.5,
+    "bal_acc": 0.5,
+    "brier": 0.2692,
+    "n": 2780,
+    "pos_rate": 0.4975
+   },
+   "R@2026-08-01|declared=declared": {
+    "exact": 0.2925,
+    "mae": 0.808,
+    "mean_label": 0.829,
+    "n": 1224
+   },
+   "R@2026-08-01|declared=undeclared": {
+    "exact": 0.3253,
+    "mae": 0.7177,
+    "mean_label": 0.61,
+    "n": 372
+   },
+   "R@2026-08-01|repo=TauCeti": {
+    "exact": 0.0267,
+    "mae": 0.9733,
+    "mean_label": 0.039,
+    "n": 636
+   },
+   "R@2026-08-01|repo=formal-conjectures": {
+    "exact": 0.6622,
+    "mae": 0.388,
+    "mean_label": 1.067,
+    "n": 299
+   },
+   "R@2026-08-01|repo=mathlib4": {
+    "exact": 0.3994,
+    "mae": 0.7882,
+    "mean_label": 1.359,
+    "n": 661
+   },
+   "T7@2026-08-01|declared=declared": {
+    "auroc": 0.5,
+    "bal_acc": 0.5,
+    "brier": 0.2738,
+    "n": 1657,
+    "pos_rate": 0.4237
+   },
+   "T7@2026-08-01|declared=undeclared": {
+    "auroc": 0.5,
+    "bal_acc": 0.5,
+    "brier": 0.2698,
+    "n": 441,
+    "pos_rate": 0.4444
+   },
+   "T7@2026-08-01|repo=TauCeti": {
+    "auroc": 0.5,
+    "bal_acc": 0.5,
+    "brier": 0.3486,
+    "n": 627,
+    "pos_rate": 0.0335
+   },
+   "T7@2026-08-01|repo=formal-conjectures": {
+    "auroc": 0.5,
+    "bal_acc": 0.5,
+    "brier": 0.2142,
+    "n": 437,
+    "pos_rate": 0.7346
+   },
+   "T7@2026-08-01|repo=mathlib4": {
+    "auroc": 0.5,
+    "bal_acc": 0.5,
+    "brier": 0.252,
+    "n": 1034,
+    "pos_rate": 0.5377
+   }
+  }
+ },
+ "repo_decl": {
+  "cutoffs": {
+   "M30@2026-07-01": {
+    "auroc": 0.7343,
+    "bal_acc": 0.6156,
+    "brier": 0.1404,
+    "n": 24036,
+    "pos_rate": 0.8345,
+    "within_repo": 0.5365
+   },
+   "M30@2026-08-01": {
+    "auroc": 0.7941,
+    "auroc_ci": [
+     0.7853,
+     0.8028
+    ],
+    "bal_acc": 0.615,
+    "brier": 0.1114,
+    "n": 21756,
+    "pos_rate": 0.8539,
+    "within_repo": 0.5398
+   },
+   "M30@2026-09-01": {
+    "auroc": 0.7966,
+    "bal_acc": 0.6196,
+    "brier": 0.1022,
+    "n": 16886,
+    "pos_rate": 0.8606,
+    "within_repo": 0.5307
+   },
+   "R@2026-07-01": {
+    "exact": 0.2587,
+    "mae": 0.9112,
+    "mean_label": 0.868,
+    "n": 1844,
+    "within_repo": 0.886
+   },
+   "R@2026-08-01": {
+    "exact": 0.2387,
+    "mae": 0.7996,
+    "mean_label": 0.778,
+    "n": 1596,
+    "within_repo": 0.7844
+   },
+   "R@2026-09-01": {
+    "exact": 0.5148,
+    "mae": 0.6445,
+    "mean_label": 0.715,
+    "n": 1317,
+    "within_repo": 0.6533
+   },
+   "T7@2026-07-01": {
+    "auroc": 0.6411,
+    "bal_acc": 0.6046,
+    "brier": 0.2877,
+    "n": 2439,
+    "pos_rate": 0.4367,
+    "within_repo": 0.5173
+   },
+   "T7@2026-08-01": {
+    "auroc": 0.6449,
+    "auroc_ci": [
+     0.6231,
+     0.6725
+    ],
+    "bal_acc": 0.6098,
+    "brier": 0.2476,
+    "n": 2098,
+    "pos_rate": 0.428,
+    "within_repo": 0.5192
+   },
+   "T7@2026-09-01": {
+    "auroc": 0.7155,
+    "bal_acc": 0.6696,
+    "brier": 0.2201,
+    "n": 1728,
+    "pos_rate": 0.4358,
+    "within_repo": 0.5154
+   }
+  },
+  "decoy": {
+   "M30": {
+    "chance": 0.5,
+    "correct": 101,
+    "n": 200,
+    "p_value": 0.471826
+   },
+   "R": {
+    "chance": 0.25,
+    "correct": 4,
+    "n": 9,
+    "p_value": 0.165726
+   },
+   "T7": {
+    "chance": 0.5,
+    "correct": 8,
+    "n": 11,
+    "p_value": 0.113281
+   }
+  },
+  "leak_flag": false,
+  "missing": 0,
+  "strata": {
+   "M30@2026-08-01|declared=declared": {
+    "auroc": 0.7475,
+    "bal_acc": 0.7519,
+    "brier": 0.083,
+    "n": 14948,
+    "pos_rate": 0.897
+   },
+   "M30@2026-08-01|declared=undeclared": {
+    "auroc": 0.7444,
+    "bal_acc": 0.5,
+    "brier": 0.1737,
+    "n": 6808,
+    "pos_rate": 0.7594
+   },
+   "M30@2026-08-01|repo=TauCeti": {
+    "auroc": 0.5444,
+    "bal_acc": 0.5,
+    "brier": 0.061,
+    "n": 17010,
+    "pos_rate": 0.9433
+   },
+   "M30@2026-08-01|repo=formal-conjectures": {
+    "auroc": 0.4857,
+    "bal_acc": 0.4857,
+    "brier": 0.3509,
+    "n": 1966,
+    "pos_rate": 0.5849
+   },
+   "M30@2026-08-01|repo=mathlib4": {
+    "auroc": 0.5893,
+    "bal_acc": 0.5893,
+    "brier": 0.2506,
+    "n": 2780,
+    "pos_rate": 0.4975
+   },
+   "R@2026-08-01|declared=declared": {
+    "exact": 0.2173,
+    "mae": 0.7719,
+    "mean_label": 0.829,
+    "n": 1224
+   },
+   "R@2026-08-01|declared=undeclared": {
+    "exact": 0.3091,
+    "mae": 0.8909,
+    "mean_label": 0.61,
+    "n": 372
+   },
+   "R@2026-08-01|repo=TauCeti": {
+    "exact": 0.0267,
+    "mae": 0.7363,
+    "mean_label": 0.039,
+    "n": 636
+   },
+   "R@2026-08-01|repo=formal-conjectures": {
+    "exact": 0.3545,
+    "mae": 0.7203,
+    "mean_label": 1.067,
+    "n": 299
+   },
+   "R@2026-08-01|repo=mathlib4": {
+    "exact": 0.3903,
+    "mae": 0.8965,
+    "mean_label": 1.359,
+    "n": 661
+   },
+   "T7@2026-08-01|declared=declared": {
+    "auroc": 0.5814,
+    "bal_acc": 0.6357,
+    "brier": 0.2491,
+    "n": 1657,
+    "pos_rate": 0.4237
+   },
+   "T7@2026-08-01|declared=undeclared": {
+    "auroc": 0.8233,
+    "bal_acc": 0.5,
+    "brier": 0.2419,
+    "n": 441,
+    "pos_rate": 0.4444
+   },
+   "T7@2026-08-01|repo=TauCeti": {
+    "auroc": 0.5814,
+    "bal_acc": 0.5814,
+    "brier": 0.1442,
+    "n": 627,
+    "pos_rate": 0.0335
+   },
+   "T7@2026-08-01|repo=formal-conjectures": {
+    "auroc": 0.4801,
+    "bal_acc": 0.4801,
+    "brier": 0.3628,
+    "n": 437,
+    "pos_rate": 0.7346
+   },
+   "T7@2026-08-01|repo=mathlib4": {
+    "auroc": 0.4962,
+    "bal_acc": 0.5,
+    "brier": 0.2616,
+    "n": 1034,
+    "pos_rate": 0.5377
+   }
+  }
+ }
+}
