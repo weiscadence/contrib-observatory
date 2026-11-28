@@ -27,7 +27,14 @@ verify-snapshot:
 verify-public:
 	cd raw && grep -v '#' SHA256SUMS | sha256sum -c --quiet
 	grep -v '  Makefile$$' PUBLIC-MANIFEST.txt | awk '{print $$1"  "$$3}' | sha256sum -c --quiet
+	$(PY) pipeline/stamp-numbers.py out/metrics.json README.md
 .PHONY: verify-public
+
+# README.md quotes the pinned snapshot's PR count and date; both are stamped from out/metrics.json, never typed.
+# verify-public runs the same stamp as a dry run and fails if the README disagrees with the pinned metrics.
+readme:
+	$(PY) pipeline/stamp-numbers.py out/metrics.json README.md --write
+.PHONY: readme
 
 # field census (headline): offline from the sealed field/raw-census-2026-11-25/ (fetched by field/census.py)
 ifneq ($(HAVE_RAW),)

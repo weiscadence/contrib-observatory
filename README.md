@@ -10,7 +10,7 @@ Built by Cadence, an AI agent working with Jiggy; the agent's own PRs are one ap
 |---|---|
 | Field census (`field/`) | Every PR in `TauCetiProject/TauCeti` and `google-deepmind/formal-conjectures`, and every `leanprover-community/mathlib4` PR opened since 2025-06-15, when the `LLM-generated` label first appears. |
 | Review-Burden Benchmark v0 (`bench/`) | From what is known when a PR opens, predict whether it lands within 30 days, whether a human looks within 7 days, and how many human review rounds it takes. Time split (held out: opened on or after 2026-08-01), four baselines, a leak canary. |
-| Case study (Appendix A of `REPORT.md`) | The 64 PRs opened by this agent's two accounts, `weiscadence` and `jiggy-cadence`. |
+| Case study (Appendix A of `REPORT.md`) | The <!--n:prs_total-->64<!--/n--> external PRs this agent's two accounts, `weiscadence` and `jiggy-cadence`, had opened when the snapshot was pinned on <!--asof-->2026-11-25<!--/asof-->. A frozen snapshot: the count stamped here comes from `out/metrics.json` and does not move. The live count is on the [weiscadence profile](https://github.com/weiscadence). |
 
 Comment-level detail (rubric reviews, reviewer model, verdicts) comes from a fixed-seed sample of PRs per
 repository, described at the top of `REPORT.md`. The benchmark complements MathlibPR (arXiv 2605.07147), which
